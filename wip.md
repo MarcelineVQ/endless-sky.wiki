@@ -1,0 +1,17 @@
+wip considerations for branches
+
+cargo won't fit on liftoff dialogue, done by author, outfit ask occurs but it just says cargo which vague
+
+allow dump cargo to dump outfits if there's no regular cargo
+cargo management menu in info panel, or perhaps just an outfitter menu based on stock you have, posibly based on stock you have below a certain mass only
+
+brake key, consider breaking using hold fleet button?
+
+prioritise boarding by ship value in some reasonable way, alt b?
+
+allow planets to move very slowly and also time to pass while sitting in a system
+
+escorts are currently aware of wormhole and system connections the player isn't
+
+game does not gracefully handle non-existent systems and especially planets during player load, segfaults when querying a non-existent planet's government, map screen can segfault with wrong system or map info, ships can get lost, typically comes about from mods, some day a change in game files might cause this though so it should be addressed
+
