@@ -1,8 +1,8 @@
 wip considerations for branches
 
-cargo won't fit on liftoff dialogue, done by author, outfit ask occurs but it just says cargo which vague
+cargo won't fit on liftoff dialogue, done by author, outfit ask occurs but it just says cargo which is vague
 
-allow dump cargo to dump outfits if there's no regular cargo
+allow dump cargo to dump outfits if there's no regular cargo  
 cargo management menu in info panel, or perhaps just an outfitter menu based on stock you have, posibly based on stock you have below a certain mass only
 
 brake key, consider breaking using hold fleet button?
