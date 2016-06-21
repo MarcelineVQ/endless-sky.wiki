@@ -18,7 +18,8 @@
 
 * npc dagger can't seem to repair player, check if escort dagger can  
 I think this is because refueling and repairing are the same action or check  
-^ related to https://github.com/endless-sky/endless-sky/issues/1230 ?
+^ related to https://github.com/endless-sky/endless-sky/issues/1230 ?  
+Ship::Board reveals that repair can happen without refueling, so ships are capable, likely an issue with checking for repairs using CanRefuel instead of checking if a ship needs repairs more than fuel
 
 * outfitter should check if you have a slot free to equip something before saying you can't buy it or don't have space for it
 
