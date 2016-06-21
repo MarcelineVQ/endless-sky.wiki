@@ -50,7 +50,9 @@ NOTE: determine what happens to the confirmation dialogue if you sell a massive 
 * Korath Raiders use Intrusion Countermeasure outfit which has quarg flavor text
 
 * Fighters you capture seem to need to land on a planet before they'll recharge/repair in your bays, I guess 'ownership' doesn't happen until you land, like swizzle color change, is this intended?  
-Check if bay regen is based off parent's shield and hull regen
+Check if bay regen is based off parent's shield and hull regen  
+
+* fighters you have just captured don't trigger their parent to stay still so they can dock quickly, typically causing them to get disabled/destroyed due to their low hp
 
 * escorts repair escorts but not the player, intentional? should escorts refuel the player without asking as well?
 
