@@ -52,3 +52,5 @@ NOTE: determine what happens to the confirmation dialogue if you sell a massive 
 Check if bay regen is based off parent's shield and hull regen
 
 * escorts repair escorts but not the player, intentional? should escorts refuel the player without asking as well?
+
+* Algenib's syndicate fleet presence is too high considering it's two jumps into pirate territory
