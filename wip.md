@@ -25,3 +25,5 @@ dead ships shouldn't cause yellow course plotting, they're dead not 'unable to j
 having just a single ship causes yellow course plotting, not sure if intentional
 
 outfitter panel of map screen should have tick boxes for outfits to filter locations, enhancement of very low priority
+
+since it has demarcations check to see if some unreasonable fuel total breaks the fuel indicator in the main ui
