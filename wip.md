@@ -36,4 +36,5 @@ outfitter screen available on any planet, limited to what's on your ships and in
 
 * 'total:' row in bank tab might as well be a 'totals:' row and display total principals as well as payments
 
-* in the shipyard/oufitter mechanics tooltips can show up when you hover over the buy/sell/leave buttons if your fleet is large enough that the fleet/ship-info section can be scrolled.
+* in the shipyard/oufitter mechanics tooltips can show up when you hover over the buy/sell/leave buttons if your fleet is large enough that the fleet/ship-info section can be scrolled.  
+^ possible fix example https://github.com/endless-sky/endless-sky/pull/850/files
