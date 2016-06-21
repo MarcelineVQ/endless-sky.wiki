@@ -46,7 +46,8 @@ NOTE: determine what happens to the confirmation dialogue if you sell a massive 
 
 * game uses a concerning amount of fixed numbers in ui drawing, determine if they're just convenient and are actually scaled and if not consider options for scaleable UI
 
-* ship turning can be quite jittery when performing a boarding dock, possibly occurs with faster turn speeds
+* ship turning can be quite jittery when performing a boarding dock, possibly occurs with faster turn speeds  
+Similar behavior during AI::DoScatter, a good place to investigate
 
 * Korath Raiders use Intrusion Countermeasure outfit which has quarg flavor text
 
