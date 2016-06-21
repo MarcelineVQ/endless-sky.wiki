@@ -65,3 +65,5 @@ Check if bay regen is based off parent's shield and hull regen
 * enemy ships should try to capture you when you're disabled, otherwise why have a capture defense stat and option. if they do it should be more frequent, it's never happened to me
 
 * when you request fuel from an escort and it can supply enough for your jump but won't have enough for itself after, it should still provide you with it
+
+* when in space and you select a ship from your fleet on the info screen, there should be a button to exit info screen with that ship targeted
