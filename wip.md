@@ -47,4 +47,5 @@ NOTE: determine what happens to the confirmation dialogue if you sell a massive 
 
 * Korath Raiders use Intrusion Countermeasure outfit which has quarg flavor text
 
-* Fighters you capture seem to need to land on a planet before they'll repair in your bays, I guess 'ownership' doesn't happen until you land, like swizzle color change, is this intended?
+* Fighters you capture seem to need to land on a planet before they'll recharge/repair in your bays, I guess 'ownership' doesn't happen until you land, like swizzle color change, is this intended?  
+Check if bay regen is based off parent's shield and hull regen
