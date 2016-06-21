@@ -31,3 +31,5 @@ outfitter screen available on any planet, limited to what's on your ships and in
 * if you map a maximum distance route: when you're currently jumping to hyperspace you've just paid your fuel cost but you're not in the next system yet, if you hit 'm' during this period the route on the map will claim you're able to make one less jump than you actually can, almost certainly because it's checking against your now diminished fuel ammount vs the system you're technically still in. once jump completes this fixes itself but is odd and potentially confusing to people. should probably go ahead and set your current system to the next one when fuel is paid
 
 * selecting multiple ships in shipyard should display total value somewhere, possibly also in outfitter
+
+* barb proton variant should have a different name than to make it apearant it's different and not an error
