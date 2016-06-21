@@ -1,31 +1,33 @@
-wip considerations for branches
+###wip considerations for branches
 
-A cargo won't fit on liftoff dialogue was done by author, good addition but when ask occurs but it just says cargo which is vague, reasonable to tell you it's dumping outfits if it is since it may be hard to get them again
+* A cargo won't fit on liftoff dialogue was done by author, good addition but when ask occurs but it just says cargo which is vague, reasonable to tell you it's dumping outfits if it is since it may be hard to get them again
 
-allow dump-all-cargo to dump outfits if there's no regular cargo  
+* allow dump-all-cargo to dump outfits if there's no regular cargo  
 outfitter screen available on any planet, limited to what's on your ships and in cargo if no Outfitter present, possibly mass limits to keep planets with real outfitters more relevant?
 
-add brake key to halt flagship, consider braking using hold fleet button?
+* add brake key to halt flagship, consider braking using hold fleet button?
 
-prioritise boarding by ship value in some reasonable way, alt b?
+* prioritise boarding by ship value in some reasonable way, alt b?
 
-allow planets to move very slowly and also time to pass while sitting in a system
+* allow planets to move very slowly and also time to pass while sitting in a system
 
-escorts are currently aware of wormhole and system connections the player isn't
+* escorts are currently aware of wormhole and system connections the player isn't
 
-game does not gracefully handle non-existent systems and especially planets during player load, segfaults when querying a non-existent planet's government, map screen can segfault with wrong system or map info, ships can get lost, invalid systems/planets typically come about from mods, some day a change in game files or mod toggling might cause this to be a larger issue so it should be addressed
+* game does not gracefully handle non-existent systems and especially planets during player load, segfaults when querying a non-existent planet's government, map screen can segfault with wrong system or map info, ships can get lost, invalid systems/planets typically come about from mods, some day a change in game files or mod toggling might cause this to be a larger issue so it should be addressed
 
-npc dagger can't seem to repair player, check if escort dagger can  
+* npc dagger can't seem to repair player, check if escort dagger can  
 ^ related to https://github.com/endless-sky/endless-sky/issues/1230 ?
 
-outfitter should check if you can equip something before saying you can't buy it
+* outfitter should check if you can equip something before saying you can't buy it
 
-dead ships shouldn't cause yellow course plotting, they're dead not 'unable to jump'
+* dead ships shouldn't cause yellow course plotting, they're dead not 'unable to jump'
 
-having just a single ship causes yellow course plotting, not sure if intentional
+* having just a single ship causes yellow course plotting, not sure if intentional
 
-outfitter panel of map screen should have tick boxes for outfits to filter locations, enhancement of very low priority
+* outfitter panel of map screen should have tick boxes for outfits to filter locations, enhancement of very low priority
 
-since it has demarcations check to see if some unreasonable fuel total breaks the fuel indicator in the main ui
+* since it has demarcations check to see if some unreasonable fuel total breaks the fuel indicator in the main ui
 
-if you map a maximum distance route: when you're currently jumping to hyperspace you've just paid your fuel cost but you're not in the next system yet, if you hit 'm' during this period the route on the map will claim you're able to make one less jump than you actually can, almost certainly because it's checking against your now diminished fuel ammount vs the system you're technically still in. once jump completes this fixes itself but is odd and potentially confusing to people. should probably go ahead and set your current system to the next one when fuel is paid
+* if you map a maximum distance route: when you're currently jumping to hyperspace you've just paid your fuel cost but you're not in the next system yet, if you hit 'm' during this period the route on the map will claim you're able to make one less jump than you actually can, almost certainly because it's checking against your now diminished fuel ammount vs the system you're technically still in. once jump completes this fixes itself but is odd and potentially confusing to people. should probably go ahead and set your current system to the next one when fuel is paid
+
+* selecting multiple ships in shipyard should display total value somewhere, possibly also in outfitter
