@@ -15,7 +15,7 @@ escorts are currently aware of wormhole and system connections the player isn't
 
 game does not gracefully handle non-existent systems and especially planets during player load, segfaults when querying a non-existent planet's government, map screen can segfault with wrong system or map info, ships can get lost, typically comes about from mods, some day a change in game files might cause this though so it should be addressed
 
-dagger can't seem to repair player
+npc dagger can't seem to repair player, check if escort dagger can
 
 outfitter should check if you can equip something before saying you can't buy it
 
