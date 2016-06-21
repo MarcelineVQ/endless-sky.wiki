@@ -46,3 +46,5 @@ NOTE: determine what happens to the confirmation dialogue if you sell a massive 
 * ship turning can be quite jittery when performing a boarding dock, possibly occurs with faster turn speeds
 
 * Korath Raiders use Intrusion Countermeasure outfit which has quarg flavor text
+
+* Fighters you capture seem to need to land on a planet before they'll repair in your bays, I guess 'ownership' doesn't happen until you land, like swizzle color change, is this intended?
