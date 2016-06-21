@@ -18,7 +18,7 @@ outfitter screen available on any planet, limited to what's on your ships and in
 * npc dagger can't seem to repair player, check if escort dagger can  
 ^ related to https://github.com/endless-sky/endless-sky/issues/1230 ?
 
-* outfitter should check if you can equip something before saying you can't buy it
+* outfitter should check if you have a slot free to equip something before saying you can't buy it or don't have space for it
 
 * dead ships shouldn't cause yellow course plotting, they're dead not 'unable to jump'
 
@@ -43,6 +43,6 @@ NOTE: determine what happens to the confirmation dialogue if you sell a massive 
 
 * game uses a concerning amount of fixed numbers in ui drawing, determine if they're just convenient and are actually scaled and if not consider options for scaleable UI
 
-* ship turning can be quite jittery when performing a boarding dock
+* ship turning can be quite jittery when performing a boarding dock, possibly occurs with faster turn speeds
 
 * Korath Raiders use Intrusion Countermeasure outfit which has quarg flavor text
