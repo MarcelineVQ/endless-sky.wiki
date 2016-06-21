@@ -3,7 +3,8 @@
 * A cargo won't fit on liftoff dialogue was done by author, good addition but when ask occurs but it just says cargo which is vague, reasonable to tell you it's dumping outfits if it is since it may be hard to get them again
 
 * allow dump-all-cargo to dump outfits if there's no regular cargo  
-outfitter screen available on any planet, limited to what's on your ships and in cargo if no Outfitter present, possibly mass limits to keep planets with real outfitters more relevant?
+
+* outfitter screen available on any planet, limited to what's on your ships and in cargo if no Outfitter present, possibly mass limits to keep planets with real outfitters more relevant?
 
 * add brake key to halt flagship, consider braking using hold fleet button?
 
@@ -49,3 +50,5 @@ NOTE: determine what happens to the confirmation dialogue if you sell a massive 
 
 * Fighters you capture seem to need to land on a planet before they'll recharge/repair in your bays, I guess 'ownership' doesn't happen until you land, like swizzle color change, is this intended?  
 Check if bay regen is based off parent's shield and hull regen
+
+* escorts repair escorts but not the player, intentional? should escorts refuel the player without asking as well?
