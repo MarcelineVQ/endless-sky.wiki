@@ -17,6 +17,7 @@
 * game does not gracefully handle non-existent systems and especially planets during player load, segfaults when querying a non-existent planet's government, map screen can segfault with wrong system or map info, ships can get lost, invalid systems/planets typically come about from mods, some day a change in game files or mod toggling might cause this to be a larger issue so it should be addressed
 
 * npc dagger can't seem to repair player, check if escort dagger can  
+I think this is because refueling and repairing are the same action or check  
 ^ related to https://github.com/endless-sky/endless-sky/issues/1230 ?
 
 * outfitter should check if you have a slot free to equip something before saying you can't buy it or don't have space for it
