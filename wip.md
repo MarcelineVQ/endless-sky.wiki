@@ -38,3 +38,5 @@ outfitter screen available on any planet, limited to what's on your ships and in
 
 * in the shipyard/oufitter mechanics tooltips can show up when you hover over the buy/sell/leave buttons if your fleet is large enough that the fleet/ship-info section can be scrolled.  
 ^ possible fix example https://github.com/endless-sky/endless-sky/pull/850/files
+
+* game uses a concerning amount of fixed numbers in ui drawing, determine if they're just convenient and are actually scaled and if not consider options for scaleable UI
