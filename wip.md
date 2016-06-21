@@ -1,11 +1,11 @@
 wip considerations for branches
 
-cargo won't fit on liftoff dialogue, done by author, outfit ask occurs but it just says cargo which is vague
+A cargo won't fit on liftoff dialogue was done by author, good addition but when ask occurs but it just says cargo which is vague, reasonable to tell you it's dumping outfits if it is since it may be hard to get them again
 
-allow dump cargo to dump outfits if there's no regular cargo  
-cargo management menu in info panel, or perhaps just an outfitter menu based on stock you have, posibly based on stock you have below a certain mass only
+allow dump-all-cargo to dump outfits if there's no regular cargo  
+outfitter screen available on any planet, limited to what's on your ships and in cargo if no Outfitter present, possibly mass limits to keep planets with real outfitters more relevant?
 
-brake key, consider breaking using hold fleet button?
+add brake key to halt flagship, consider braking using hold fleet button?
 
 prioritise boarding by ship value in some reasonable way, alt b?
 
