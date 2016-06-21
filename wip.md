@@ -60,3 +60,5 @@ Check if bay regen is based off parent's shield and hull regen
 * Algenib's syndicate fleet presence is too high considering it's two jumps into pirate territory
 
 * causing a planet to be temporarily hostile to you by provoking its government which is currently friendly causes bribes-to-land to be accepted but you're unable to land
+
+* enemy ships should try to capture you when you're disabled, otherwise why have a capture defense stat and option. if they do it should be more frequent, it's never happened to me
