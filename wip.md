@@ -23,3 +23,5 @@ outfitter should check if you can equip something before saying you can't buy it
 dead ships shouldn't cause yellow course plotting, they're dead not 'unable to jump'
 
 having just a single ship causes yellow course plotting, not sure if intentional
+
+outfitter panel of map screen should have tick boxes for outfits to filter locations, enhancement of very low priority
