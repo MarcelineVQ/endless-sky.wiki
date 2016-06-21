@@ -42,3 +42,5 @@ NOTE: determine what happens to the confirmation dialogue if you sell a massive 
 ^ possible fix example https://github.com/endless-sky/endless-sky/pull/850/files
 
 * game uses a concerning amount of fixed numbers in ui drawing, determine if they're just convenient and are actually scaled and if not consider options for scaleable UI
+
+* ship turning can be quite jittery when performing a boarding dock
