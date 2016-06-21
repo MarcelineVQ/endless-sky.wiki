@@ -27,3 +27,5 @@ having just a single ship causes yellow course plotting, not sure if intentional
 outfitter panel of map screen should have tick boxes for outfits to filter locations, enhancement of very low priority
 
 since it has demarcations check to see if some unreasonable fuel total breaks the fuel indicator in the main ui
+
+if you map a maximum distance route: when you're currently jumping to hyperspace you've just paid your fuel cost but you're not in the next system yet, if you hit 'm' during this period the route on the map will claim you're able to make one less jump than you actually can, once jump completes this fixes itself. is odd and potentially confusing to people
