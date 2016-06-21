@@ -35,3 +35,5 @@ outfitter screen available on any planet, limited to what's on your ships and in
 * barb proton variant should have a different name than to make it apearant it's different and not an error
 
 * 'total:' row in bank tab might as well be a 'totals:' row and display total principals as well as payments
+
+* in the shipyard/oufitter mechanics tooltips can show up when you hover over the buy/sell/leave buttons if your fleet is large enough that the fleet/ship-info section can be scrolled.
