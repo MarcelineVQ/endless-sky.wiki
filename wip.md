@@ -11,7 +11,8 @@ most reasonably the game could default missing info to the sources determined in
 I think this is because refueling and repairing are the same action or check  
 ^ related to https://github.com/endless-sky/endless-sky/issues/1230 ?  
 Ship::Board reveals that repair can happen without refueling, so ships are capable, likely an issue with checking for repairs using CanRefuel instead of checking if a ship needs repairs more than fuel  
-my korath chaser was able to repair my bactrian before docking to it, given that, you're likely looking for differences in between escort and individuals.
+my korath chaser was able to repair my bactrian before docking to it, given that, you're likely looking for differences in between escort and individuals.  
+I've also seen korath chasers repair npc korath raiders, what is the difference between dagger and chaser?
 
 * if you map a maximum distance route: when you're currently jumping to hyperspace you've just paid your fuel cost but you're not in the next system yet, if you hit 'm' during this period the route on the map will claim you're able to make one less jump than you actually can, almost certainly because it's checking against your now diminished fuel ammount vs the system you're technically still in. once jump completes this fixes itself but is odd and potentially confusing to people. should probably go ahead and set your current system to the next one when fuel is paid
 
