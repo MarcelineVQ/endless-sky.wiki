@@ -81,6 +81,7 @@ Check if bay regen is based off parent's shield and hull regen
 ##content
 * Korath Raiders use Intrusion Countermeasure outfit which has quarg icon and flavor text
 
-* barb proton variant should have a slightly different name than barb to make it apparent it's different and not an error in data
+* barb proton variant should have a slightly different name than barb to make it apparent it's different and not an error in data  
+according to ships.txt barb has a variant name but the shop isn't using it
 
 * Algenib's syndicate fleet presence is too high considering it's two jumps into pirate territory after an empty system and its merchant presence is also strange, bringing goods to the planet makes sense to a degree but everyone nearby will attack merchants
