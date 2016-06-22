@@ -75,5 +75,5 @@ Check if bay regen is based off parent's shield and hull regen
 
 * barb proton variant should have a different name than barb to make it apparent it's different and not an error in data
 
-* Algenib's syndicate fleet presence is too high considering it's two jumps into pirate territory
+* Algenib's syndicate fleet presence is too high considering it's two jumps into pirate territory and its merchant presence is silly
 
