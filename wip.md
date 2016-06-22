@@ -32,10 +32,11 @@ my korath chaser was able to repair my bactrian before docking to it, given that
 
 * when you request fuel from an escort and it can supply enough for your jump but won't have enough for itself after, it should still provide you with it
 
-* when you have deploy-fighters toggled off, fighters you have just captured try to dock but don't trigger their parent to stay still so they can dock quickly, typically causing them to get disabled/destroyed due to their low hp
+* when you have deploy-fighters toggled off, fighters you have just captured try to dock but when in combat they  don't trigger their parent to stay still so they can dock quickly, typically causing them to get disabled/destroyed due to their low hp
 
 * having just a single ship causes yellow course plotting on map
 
+* you can scroll the outfits/ships farther with arrow keys than mousewheel in shopscreen
 
 
 ##enhancements
