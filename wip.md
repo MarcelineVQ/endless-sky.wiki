@@ -23,17 +23,21 @@ my korath chaser was able to repair my bactrian before docking to it
 
 * dead ships shouldn't cause yellow course plotting, they're dead not 'unable to jump'
 
-* outfitter should check if you have a slot free to equip something before saying you can't buy it or don't have space for it
+* outfitter should check if you have a slot free to equip as weapon/turret before saying you can't buy it or don't have space for it
 
-##enhancements
-
-* enemy ships should try to capture you when you're disabled, otherwise why have a capture defense stat and option. if they do it should be more frequent, it's never happened to me
+* enemy ships should try to capture you when you're disabled, otherwise why have a capture defense stat for the player
 
 * when you request fuel from an escort and it can supply enough for your jump but won't have enough for itself after, it should still provide you with it
 
-* when in space and you select a ship from your fleet on the info screen, there should be a button to exit info screen with that ship targeted
-
 * when you have deploy-fighters toggled off, fighters you have just captured try to dock but don't trigger their parent to stay still so they can dock quickly, typically causing them to get disabled/destroyed due to their low hp
+
+* having just a single ship causes yellow course plotting on map
+
+
+
+##enhancements
+
+* when in space and you select a ship from your fleet on the info screen, there should be a button to exit info screen with that ship targeted
 
 * no-room-for-cargo-on-liftoff dialogue was done by author, good addition but when ask occurs it just says cargo which is vague, reasonable to tell you it's dumping outfits if it is since it may be hard to get them again
 
@@ -57,23 +61,20 @@ NOTE: determine what happens to the confirmation dialogue if you sell a massive 
 
 ##question
 
-* since it has demarcations check to see if some unreasonable fuel total breaks the fuel indicator in the main ui
-
-* having just a single ship causes yellow course plotting on map, not sure if intentional
+* since it has demarcations, check to see if some unreasonable fuel total breaks the fuel indicator in the main ui
 
 * game uses a concerning amount of fixed numbers in ui drawing, determine if they're just convenient and are actually scaled and if not consider options for scaleable UI
 
-* ship turning can be quite jittery when performing a boarding dock, possibly occurs with faster turn speeds  
-Similar behavior during AI::DoScatter, a good place to investigate
+* ship turning can be quite jittery when performing a boarding dock, possibly occurs with faster turn speeds, look for solutions to this
 
 * Fighters you capture seem to need to land on a planet before they'll recharge/repair in your bays, I guess 'ownership' doesn't happen until you land, like swizzle color change, is this intended?  
 Check if bay regen is based off parent's shield and hull regen 
 
-* escorts repair escorts but not the player, intentional in case you want avoid attracting attention until the battle ends? should escorts refuel the player without asking as well?
+* escorts repair escorts but not the player, intentional in case you want to avoid attracting attention until the battle ends? should escorts refuel the player without asking as well?
 
 ##content
 * Korath Raiders use Intrusion Countermeasure outfit which has quarg icon and flavor text
 
-* barb proton variant should have a different name than barb to make it apparent it's different and not an error in data
+* barb proton variant should have a slightly different name than barb to make it apparent it's different and not an error in data
 
-* Algenib's syndicate fleet presence is too high considering it's two jumps into pirate territory after an empty system and its merchant presence is silly
+* Algenib's syndicate fleet presence is too high considering it's two jumps into pirate territory after an empty system and its merchant presence is also strange, bringing goods to the planet makes sense to a degree but everyone nearby will attack merchants
