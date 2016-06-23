@@ -13,6 +13,8 @@ most reasonably the game could default missing info to the sources determined in
 * in the shipyard/oufitter mechanics tooltips can show up when you hover over the buy/sell/leave buttons if your fleet is large enough that the fleet/ship-info section can be scrolled.  
 ^ possible fix example https://github.com/endless-sky/endless-sky/pull/850/files
 
+* recently when I came back into the system a disabled enemy ship ended up located over a station it could land on and it seemed to try it a few times before drifting off it, the ship was disabled though
+
 ##mechanics
 
 * capturing a ship before it releases its fighters (and probably drones) will jettison the fighters, which makes sense for manned craft but what about unmanned?
