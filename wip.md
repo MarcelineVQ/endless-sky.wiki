@@ -37,6 +37,8 @@ most reasonably the game could default missing info to the sources determined in
 
 ##enhancements
 
+* fleet summary tab or table giving you things like total fighter/drone slots and average fleet dps
+
 * when in space and you select a ship from your fleet on the info screen, there should be a button to exit info screen with that ship targeted
 
 * no-room-for-cargo-on-liftoff dialogue was done by author, good addition but when ask occurs it just says cargo which is vague, reasonable to tell you it's dumping outfits if it is since it may be hard to get them again
