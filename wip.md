@@ -38,6 +38,9 @@ most reasonably the game could default missing info to the sources determined in
 
 * allow a selection of ships to be dragged in info panel or shop panel
 
+* clicking on ship, model, system, shields, etc on the info screen should sort the ship list by that heading, alphabetic in the case of ship name  
+should this rearrange the ships permanently like dragging does?
+
 * fleet summary tab or table giving you things like total fighter/drone slots and average fleet dps
 
 * clicking on an outfit name, on ship info panel for example, should give you its stats
