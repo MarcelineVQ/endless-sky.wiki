@@ -15,6 +15,8 @@ most reasonably the game could default missing info to the sources determined in
 
 ##mechanics
 
+* capturing a ship before it releases its fighters (and probably drones) will jettison the fighters, which makes sense for manned craft but what about unmanned?
+
 * escorts are currently aware of wormhole and system connections the player isn't
 
 * dead ships shouldn't cause yellow course plotting, they're dead not 'unable to jump'
