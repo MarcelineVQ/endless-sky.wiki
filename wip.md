@@ -38,6 +38,8 @@ most reasonably the game could default missing info to the sources determined in
 
 ##enhancements
 
+*allow clicking on a system multiple times on the map to give the next best couple routes within a certain tolerance
+
 * allow a selection of ships to be dragged in info panel or shop panel
 
 * clicking on ship, model, system, shields, etc on the info screen should sort the ship list by that heading, alphabetic in the case of ship name  
