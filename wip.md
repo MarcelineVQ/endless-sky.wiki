@@ -34,6 +34,8 @@ most reasonably the game could default missing info to the sources determined in
 
 ##enhancements
 
+* allow a selection of ships to be dragged in info panel or shop panel
+
 * fleet summary tab or table giving you things like total fighter/drone slots and average fleet dps
 
 * when in space and you select a ship from your fleet on the info screen, there should be a button to exit info screen with that ship targeted
