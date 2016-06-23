@@ -8,7 +8,8 @@ most reasonably the game could default missing info to the sources determined in
 * if you map a maximum distance route: when you're currently jumping to hyperspace you've just paid your fuel cost but you're not in the next system yet, if you hit 'm' during this period the route on the map will claim you're able to make one less jump than you actually can, almost certainly because it's checking against your now diminished fuel ammount vs the system you're technically still in. once jump completes this fixes itself but is odd and potentially confusing to people. should probably go ahead and set your current system to the next one when fuel is paid
 
 * recently saw route displaying my first jump as green and the rest as yellow but the only ship with so little fuel for one jump was disabled so technically couldn't make any jumps and was many systems away  
-^ https://gist.github.com/MarcelineVQ/2feb06b48182ecc61a76a91327cc793e
+^ https://gist.github.com/MarcelineVQ/2feb06b48182ecc61a76a91327cc793e  
+similar situation when I have two ships stranded in the kor system
 
 * in the shipyard/oufitter mechanics tooltips can show up when you hover over the buy/sell/leave buttons if your fleet is large enough that the fleet/ship-info section can be scrolled.  
 ^ possible fix example https://github.com/endless-sky/endless-sky/pull/850/files
