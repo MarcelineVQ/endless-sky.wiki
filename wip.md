@@ -36,6 +36,7 @@ similar situation when I have two ships stranded in the kor system
 
 * you can scroll the outfits/ships farther with arrow keys than mousewheel in shopscreen
 
+* hold position should probably hold a position, not just halt
 
 ##enhancements
 
