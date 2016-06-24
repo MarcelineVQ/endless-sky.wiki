@@ -40,7 +40,11 @@ similar situation when I have two ships stranded in the kor system
 
 ##enhancements
 
-*allow clicking on a system multiple times on the map to give the next best couple routes within a certain tolerance
+* make check [x] boxes with labels next to them for ui tables
+
+* player creation panel with toggles like hardcore and permadeath mode, hardcore mode might only allow saves/autosaves at planets with spaceports or reduce cash inflows or other possibilities, permadeath mode flatly means that when your ship explodes all that captain's saves are deleted and your captain is added to a list of dead captains, which features a summary of their net worth, licenses, and combat rating.
+
+* allow clicking on a system multiple times on the map to give the next best couple routes within a certain tolerance
 
 * allow a selection of ships to be dragged in info panel or shop panel
 
