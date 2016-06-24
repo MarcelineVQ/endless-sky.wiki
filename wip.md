@@ -20,6 +20,8 @@ similar situation when I have two ships stranded in the kor system
 
 ##mechanics
 
+* a lot of file related code doesn't care about the extension of the file it reads as long as it ends in a 3 letter extension, saves typically
+
 * capturing a ship before it releases its fighters (and probably drones) will jettison the fighters, which makes sense for manned craft but what about unmanned?
 
 * escorts are currently aware of wormhole and system connections the player isn't
