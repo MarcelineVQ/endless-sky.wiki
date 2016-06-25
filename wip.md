@@ -18,6 +18,8 @@ similar situation when I have two ships stranded in the kor system
 
 ##mechanics
 
+* during escort missions you should have to wait for escorts to be ready to jump, in a similar way to how your fleet must wait for you when you hold 'j'
+
 * a lot of file related code doesn't care about the extension of the file it reads as long as it ends in a 3 letter extension, saves typically
 
 * capturing a ship before it releases its fighters (and probably drones) will jettison the fighters, which makes sense for manned craft but what about unmanned?
