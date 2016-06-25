@@ -2,8 +2,6 @@
 
 ##bugs
 
-* snapshots can be made after the player dies
-
 * game does not gracefully handle non-existent systems and especially planets during player load, segfaults when querying a non-existent planet's government, map screen can segfault with wrong system or map info, ships can get lost, invalid systems/planets typically come about from mods, some day a change in game files or mod toggling might cause this to be a larger issue so it should be addressed  
 most reasonably the game could default missing info to the sources determined in StartConditions.cpp
 
@@ -28,7 +26,7 @@ similar situation when I have two ships stranded in the kor system
 
 * dead ships shouldn't cause yellow course plotting, they're dead not 'unable to jump'
 
-* outfitter should check if you have a slot free to equip as weapon/turret before saying you can't buy it or don't have space for it
+* outfitter should check if you have a slot free to equip a weapon/turret before saying you can't buy it or don't have space for it
 
 * enemy ships should try to capture you when you're disabled, otherwise why have a capture defense stat for the player
 
@@ -60,9 +58,9 @@ should this rearrange the ships permanently like dragging does?
 
 * fleet summary tab or table giving you things like total fighter/drone slots and average fleet dps
 
-* clicking on an outfit name, on ship info panel for example, should give you its stats
+* clicking on an outfit in the ship info panel should give you its stats
 
-* when in space and you select a ship from your fleet on the info screen, there should be a button to exit info screen with that ship targeted
+* when in space and you select a ship from your fleet on the info screen, there should be a button to exit info screen with that ship targeted or it should just happen
 
 * no-room-for-cargo-on-liftoff dialogue was done by author, good addition but when ask occurs it just says cargo which is vague, reasonable to tell you it's dumping outfits if it is since it may be hard to get them again
 
