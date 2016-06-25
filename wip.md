@@ -42,6 +42,8 @@ similar situation when I have two ships stranded in the kor system
 
 ##enhancements
 
+* F1 menus that explain what can be done with any given top UI element
+
 * make check [x] boxes with labels next to them for ui tables
 
 * player creation panel with toggles like hardcore and permadeath mode  
