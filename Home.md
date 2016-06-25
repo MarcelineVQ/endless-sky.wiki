@@ -1,5 +1,8 @@
 Welcome to the Endless Sky wiki! Whether you're just looking for more information on how to play the game, or whether you're hoping to help to modify and expand the game's universe by contributing your own stories and artwork, the links below should help you get started.
 
+### Useful Info for Players
+* [Less Known UI Features] (https://github.com/MarcelineVQ/endless-sky/wiki/UI-Features)
+
 ### Fork Specific
 * [wip page] (https://github.com/MarcelineVQ/endless-sky/wiki/wip)
 
