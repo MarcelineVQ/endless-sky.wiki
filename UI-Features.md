@@ -1,23 +1,23 @@
 # Less Known UI Features
 
-You can select multiple ships in the Outfitter, Shipyard, and Info panel using shift+click or ctrl+click, this also means you can sell multiple ships at once.  
-The Info Panel 'i' can be used to park 'p' ships when landed on a planet.  
-You can reorganize ships while in the Info Panel while landed.  
-The Info Panel can be used to dump cargo when in flight by selecting specific cargo or pressing the dumping all button.  
-Clicking on a ship's name in the Ship Info tab of the Info Panel allows you to rename the ship.
+* You can select multiple ships in the Outfitter, Shipyard, and Info panel using shift+click or ctrl+click, this also means you can sell multiple ships at once.
+* The Info Panel 'i' can be used to park 'p' ships when landed on a planet.
+* You can reorganize ships while in the Info Panel while landed.
+* The Info Panel can be used to dump cargo when in flight by selecting specific cargo or pressing the dumping all button.
+* Clicking on a ship's name in the Ship Info tab of the Info Panel allows you to rename the ship.
 
-While on the Ports/Missions screen in the Map Panel you can press 'f' to search for a particular system.  
-While on the Ports screen in the Map Panel, if you have a system selected you can click on the stellar bodies on the system's minimap. If you've visited that location the location's description will be shown.  
-While on the Ports screen in the Map Panel, you can click on Governments, (has/hasnot been visited), and trade goods, to display different informations related to those things in the galaxy.  
-While on the Missions screen in the Map Panel, you can press 'a' to accept a mission, shift+a to cancel a mission, and hold shift+a to cancel multiple missions.  
-While on the Outfitter/Shipyard screen in the Map Panel you can press 'f' to search for a particular outfit/ship.  
-While on the Outfitter/Shipyard screen in the Map Panel you can shift+click on another outfit/ship while you have one selected to see a comparison.
+* While on the Ports/Missions screen in the Map Panel you can press 'f' to search for a particular system.
+* While on the Ports screen in the Map Panel, if you have a system selected you can click on the stellar bodies on the system's minimap. If you've visited that location the location's description will be shown.
+* While on the Ports screen in the Map Panel, you can click on Governments, (has/hasnot been visited), and trade goods, to display different informations related to those things in the galaxy.
+* While on the Missions screen in the Map Panel, you can press 'a' to accept a mission, shift+a to cancel a mission, and hold shift+a to cancel multiple missions.
+* While on the Outfitter/Shipyard screen in the Map Panel you can press 'f' to search for a particular outfit/ship.
+* While on the Outfitter/Shipyard screen in the Map Panel you can shift+click on another outfit/ship while you have one selected to see a comparison.
 
-Selecting a commodity in the Trade Panel will have that commodity selected when you go to the map 'm'.
+* Selecting a commodity in the Trade Panel will have that commodity selected when you go to the map 'm'.
 
-You can hold alt to see what shortcut keys are available on a given panel.
+* You can hold alt to see what shortcut keys are available on a given panel.
 
-ctrl, shift, and alt, will modify the amount of items you are buying or selling, this includes crew, ships, and outfits!
+* ctrl, shift, and alt, will modify the amount of items you are buying or selling, this includes crew, ships, and outfits!
 
-You can specify numbers in game with upper or lower case letter modifiers: 1K, 2m, 3B, etc, this is primarily useful for loans.  
-You can specify numbers in mission files using scientific shorthand: 1e6  
+* You can specify numbers in game with upper or lower case letter modifiers: 1K, 2m, 3B, etc, this is primarily useful for loans.
+* You can specify numbers in mission files using scientific shorthand: 1e6
