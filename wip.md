@@ -48,6 +48,8 @@ similar situation when I have two ships stranded in the kor system
 
 ##enhancements
 
+* create a travel route by dragging the mouse
+
 * Create a message log pane that pops up when you click on the message area, stores every message in the current game session.
 
 * F1 menus that explain what can be done with any given top UI element
