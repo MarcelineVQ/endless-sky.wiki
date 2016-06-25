@@ -2,7 +2,7 @@
 
 ##bugs
 
-* player disabled and not destroyed by single wasp enemy during escort mission, wasp stopped moving and let nearby ships disable it despite escorted ship still being active.
+* player disabled and not destroyed by single wasp enemy during escort mission, wasp stopped moving and let nearby ships disable it despite escorted ship still being active. escorted ship flew off
 
 * game does not gracefully handle non-existent systems and especially planets during player load, segfaults when querying a non-existent planet's government, map screen can segfault with wrong system or map info, ships can get lost, invalid systems/planets typically come about from mods, some day a change in game files or mod toggling might cause this to be a larger issue so it should be addressed  
 most reasonably the game could default missing info to the sources determined in StartConditions.cpp
@@ -20,7 +20,9 @@ similar situation when I have two ships stranded in the kor system
 
 ##mechanics
 
-* during escort missions you should have to wait for escorts to be ready to jump, in a similar way to how your fleet must wait for you when you hold 'j'
+* ships spawned by escort missions stay in the system if you disable them and land, random spawn ships disappear when you land, oddity
+
+* during escort missions you should have to wait for escorts to be ready to jump, in a similar way to how your fleet must wait for you when you hold 'j', escorted ships are essentially invulnerable if you're not in the same system as them so a mechanic to make them spend more time with you like this should be desirable
 
 * a lot of file related code doesn't care about the extension of the file it reads as long as it ends in a 3 letter extension, saves typically
 
