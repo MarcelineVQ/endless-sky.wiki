@@ -120,3 +120,7 @@ according to ships.txt barb has a variant name but the shop isn't using it
 * Algenib's syndicate fleet presence is too high considering it's two jumps into pirate territory after an empty system and its merchant presence is also strange, bringing goods to the planet makes sense to a degree but everyone nearby will attack merchants
 
 * add a ship defibrillator outfit that will bring your ship back online after being disabled for a duration and possibly also give a small amount of hull repair in general
+
+##internals
+
+* commonly a stat is desired for the player's fleet which means a lot of for loop repetition in the codewith slight variations, see if it's reasonable to create a playerfleet or fleetstat class to hold these commonalities as functions
