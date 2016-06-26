@@ -2,6 +2,9 @@
 
 ##bugs
 
+* the sell-off warning for outfits will check if your total space works but doesn't take into account being able to fit everything in real ship holds.  
+3 sparrows (15 cargo each) can not take off with 2 Liquid Nitrogen Coolers (20 space each), despite their 45 cargo space holding 2 coolers as a total.
+
 * friendly units that dock to repair you (sometimes?) don't stay for the 2 second they should to make a dock appearant
 
 * player disabled and not destroyed by single wasp enemy during escort mission, wasp stopped moving and let nearby ships disable it despite escorted ship still being active.
