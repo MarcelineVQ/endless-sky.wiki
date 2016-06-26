@@ -2,6 +2,10 @@
 
 ##bugs
 
+* extra crew hired for your other ships, while not contributing to anything on the hire screen or crew salaries, seems to be counting against space for being able to accept missions
+
+* from the non-fullscreen panels accessible from the planet panel (trade, bank, etc), when a 'd' key check creates a confirmation dialogue the ui doesn't pop correctly
+
 * the sell-off warning for outfits will check if your total space works but doesn't take into account being able to fit everything in real ship holds. items not fitting in this fashion will be sold without warning. recommend to abstract out the ship-loading code to be used in this check as well as actual loading of ship cargo  
 3 sparrows (15 cargo each) can not take off with 2 Liquid Nitrogen Coolers (20 space each), despite their 45 cargo space holding 2 coolers as a total.
 
