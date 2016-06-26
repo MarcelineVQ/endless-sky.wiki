@@ -48,6 +48,10 @@ similar situation when I have two ships stranded in the kor system
 
 ##enhancements
 
+* escorts should repair the player out of combat
+
+* ships that explode and drop their cargo should include outfit cargo
+
 * create a travel route by dragging the mouse
 
 * Create a message log pane that pops up when you click on the message area, stores every message in the current game session.
