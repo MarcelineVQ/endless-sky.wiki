@@ -71,7 +71,7 @@ similar situation when I have two ships stranded in the kor system
 * make check [x] boxes with labels next to them for ui tables
 
 * player creation panel with toggles like hardcore and permadeath mode  
-hardcore mode might only allow saves/autosaves at planets with spaceports or reduce cash inflows or other possibilities  
+hardcore mode only allows one save file or might only allow saves/autosaves at planets with spaceports or reduce cash inflows or other possibilities  
 permadeath mode flatly means that when your ship explodes all that captain's saves are deleted  
 possibly your captain is added to a list of dead captains, which features a summary of their net worth, licenses, combat rating, and their flagship, between the middle and right panels
 
