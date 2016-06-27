@@ -1,5 +1,7 @@
 # Less Known UI Features
 
+* you can press shift to carefully plan your route on the map screen
+
 * You can select multiple ships in the Outfitter, Shipyard, and Info panel using shift+click or ctrl+click, this also means you can sell multiple ships at once.
 * The Info Panel 'i' can be used to park 'p' ships when landed on a planet.
 * You can reorganize ships while in the Info Panel while landed.
