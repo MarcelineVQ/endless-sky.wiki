@@ -9,7 +9,7 @@
 * Clicking on a ship's name in the Ship Info tab of the Info Panel allows you to rename the ship.
 
 * While on the Ports/Missions screen in the Map Panel you can press 'f' to search for a particular system.
-* In the map you can plan an entire route using J and Shift+J.
+* In the map you can plan an entire route using J and Shift+J or tab/shift+tab
 * While on the Ports screen in the Map Panel, if you have a system selected you can click on the stellar bodies on the system's minimap. If you've visited that location the location's description will be shown.
 * While on the Ports screen in the Map Panel, you can click on Governments, (has/hasnot been visited), and trade goods, to display different informations related to those things in the galaxy.
 * While on the Missions screen in the Map Panel, you can press 'a' to accept a mission, shift+a to cancel a mission, and hold shift+a to cancel multiple missions.
