@@ -1,4 +1,4 @@
-This fork contains a branch called permadeath-mode that includes fixes for the regular game and additional gameplay modes to enhance your play.
+This fork contains a branch called [permadeath-mode](https://github.com/MarcelineVQ/endless-sky/tree/permadeath-mode) that includes fixes for the regular game and additional gameplay modes to enhance your play.
 
 In the player's save file is a new section called modes where these are enabled. UI support to enable them ingame is in the works.  
 e.g.:
