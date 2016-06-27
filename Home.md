@@ -5,6 +5,7 @@ Welcome to the Endless Sky wiki! Whether you're just looking for more informatio
 
 ### Fork Specific
 * [wip page] (https://github.com/MarcelineVQ/endless-sky/wiki/wip)
+* [New Game Modes] (https://github.com/MarcelineVQ/endless-sky/wiki/Permadeath-and-Hardcore)
 
 ### Playing Endless Sky
 
