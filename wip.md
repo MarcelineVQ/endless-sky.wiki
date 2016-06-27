@@ -30,6 +30,8 @@ similar situation when I have two ships stranded in the kor system
 
 ##mechanics
 
+* an escort ship refueling on a planet during a journey should recharge shields and possibly hull
+
 * ships spawned by escort missions stay in the system if you disable them and land, random spawn ships disappear when you land, oddity
 
 * during escort missions you should have to wait for escorts to be ready to jump, in a similar way to how your fleet must wait for you when you hold 'j', escorted ships are essentially invulnerable if you're not in the same system as them so a mechanic to make them spend more time with you like this should be desirable
