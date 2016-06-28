@@ -21,7 +21,9 @@ most reasonably the game could default missing info to the sources determined in
 
 * recently saw route displaying my first jump as green and the rest as yellow but the only ship with so little fuel for one jump was disabled so technically couldn't make any jumps and was many systems away  
 ^ https://gist.github.com/MarcelineVQ/2feb06b48182ecc61a76a91327cc793e  
-similar situation when I have two ships stranded in the kor system
+similar situation when I have two ships stranded in the kor system  
+apparently the drawing logic for travel plans is based on ships hyperspace type and fuel totals, the strange color is because the disabled ships has the fuel to make that jump even though it can't do it until it's repaired  
+if a ship can't eventually make it to the same path as the player its fuel shouldn't play a role in the coloring, if anything the route should be solid yellow since part of your fleet can make none of the motions, e.g. capturing a kor mereti/sestor ship and your fleet leaving kor space.
 
 * in the shipyard/oufitter mechanics tooltips can show up when you hover over the buy/sell/leave buttons if your fleet is large enough that the fleet/ship-info section can be scrolled.  
 ^ possible fix example https://github.com/endless-sky/endless-sky/pull/850/files
@@ -42,7 +44,7 @@ similar situation when I have two ships stranded in the kor system
 
 * escorts are currently aware of wormhole and system connections the player isn't
 
-* dead ships shouldn't cause yellow course plotting, they're dead not 'unable to jump'
+* dead ships shouldn't cause yellow course plotting, they're dead not 'unable to jump' or 'out of fuel' - fixed in branch 'travel-route-fixes'
 
 * outfitter should check if you have a slot free to equip a weapon/turret before saying you can't buy it or don't have space for it
 
@@ -52,7 +54,7 @@ similar situation when I have two ships stranded in the kor system
 
 * when you have deploy-fighters toggled off, fighters you have just captured try to dock but when in combat they  don't trigger their parent to stay still so they can dock quickly, typically causing them to get disabled/destroyed due to their low hp
 
-* having just a single ship causes yellow course plotting on map
+* having just a single ship causes yellow course plotting on map - fixed in branch 'travel-route-fixes'
 
 * you can scroll the outfits/ships farther with arrow keys than mousewheel in shopscreen
 
