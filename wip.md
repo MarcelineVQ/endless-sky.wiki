@@ -2,15 +2,16 @@
 
 ##bugs
 
+* you can load an unlimited amount of ammo on one ship, probably related to CargoHold::Transfer dealing in whole numbers when ammo mass is fractional
+
 * extra crew hired for your other ships, while not contributing to anything on the hire screen or crew salaries, seems to be counting against space for being able to accept missions
 
-* from the non-fullscreen panels accessible from the planet panel (trade, bank, etc), when a 'd' key check creates a confirmation dialogue the ui doesn't pop correctly
+* from the non-fullscreen panels accessible from the planet panel (trade, bank, etc), when a 'd' key check creates a confirmation dialogue the ui doesn't pop correctly - fixed in https://github.com/MarcelineVQ/endless-sky/tree/outfitter-respect-mission-passengers
 
-* the sell-off warning for outfits will check if your total space works but doesn't take into account being able to fit everything in real ship holds. items not fitting in this fashion will be sold without warning. recommend to abstract out the ship-loading code to be used in this check as well as actual loading of ship cargo  
-3 sparrows (15 cargo each) can not take off with 2 Liquid Nitrogen Coolers (20 space each), despite their 45 cargo space holding 2 coolers as a total.  
-the sell off doesn't check for ammo, not sure if intended, some ammo is hard to replace so it should be checked
+* the sell-off warning for outfits will check if your total space works but doesn't take into account being able to fit everything in real ship holds. items not fitting in this fashion will be sold without warning. recommend to abstract out the ship-cargoloading code to be used in this check as well as actual loading of ship cargo  
+e.g.: 3 sparrows (15 cargo each) can not take off with 2 Liquid Nitrogen Coolers (20 space each), despite their 45 cargo space holding 2 coolers as a total. Because the total can be held no warning will be issued.  
 
-* friendly units that dock to repair you (sometimes?) don't stay for the 2 second they should to make a dock appearant
+* friendly units that dock to repair you (sometimes?) don't stay for the 2 second they should to make a dock apparent
 
 * player disabled and not destroyed by single wasp enemy during escort mission, wasp stopped moving and let nearby ships disable it despite escorted ship still being active.
 
@@ -37,7 +38,7 @@ if a ship can't eventually make it to the same path as the player its fuel shoul
 * ships spawned by escort missions stay in the system if you disable them and land, random spawn ships disappear when you land, oddity
 
 * during escort missions you should have to wait for escorts to be ready to jump, in a similar way to how your fleet must wait for you when you hold 'j', escorted ships are essentially invulnerable if you're not in the same system as them so a mechanic to make them spend more time with you like this should be desirable
-
+f
 * a lot of file related code doesn't care about the extension of the file it reads as long as it ends in a 3 letter extension, saves typically
 
 * capturing a ship before it releases its fighters (and probably drones) will jettison the fighters, which makes sense for manned craft but what about unmanned?
@@ -60,9 +61,9 @@ if a ship can't eventually make it to the same path as the player its fuel shoul
 
 * hold position should probably hold a position, not just halt
 
-##enhancements
-
 * escorts should repair the player out of combat
+
+##enhancements
 
 * create a travel route by dragging the mouse
 
@@ -72,12 +73,12 @@ if a ship can't eventually make it to the same path as the player its fuel shoul
 
 * make check [x] boxes with labels next to them for ui tables
 
-* player creation panel with toggles like hardcore and permadeath mode  
+* player creation panel with toggles like [hardcore and permadeath mode](https://github.com/MarcelineVQ/endless-sky/wiki/Permadeath-and-Hardcore)  
 hardcore mode only allows one save file or might only allow saves/autosaves at planets with spaceports or reduce cash inflows or other possibilities  
 permadeath mode flatly means that when your ship explodes all that captain's saves are deleted  
 possibly your captain is added to a list of dead captains, which features a summary of their net worth, licenses, combat rating, and their flagship, between the middle and right panels
 
-* allow clicking on a system multiple times on the map to give the next best couple routes within a certain tolerance
+* allow clicking on a destination system multiple times on the map to give the next best couple routes within a certain tolerance
 
 * allow a selection of ships to be dragged in info panel or shop panel
 
@@ -88,13 +89,14 @@ should this rearrange the ships permanently like dragging does?
 
 * clicking on an outfit in the ship info panel should give you its stats
 
-* when in space and you select a ship from your fleet on the info screen, there should be a button to exit info screen with that ship targeted or it should just happen
+* when in space and you select a single ship from your fleet on the info screen, there should be a button to exit info screen with that ship targeted or it should just happen
 
 * no-room-for-cargo-on-liftoff dialogue was done by author, good addition but when ask occurs it just says cargo which is vague, reasonable to tell you it's dumping outfits if it is since it may be hard to get them again
 
 * allow dump-all-cargo on info screen to dump outfits if there's no regular cargo  
 
-* outfitter screen available on any planet, limited to what's on your ships and in cargo if no Outfitter present, possibly mass limits to keep planets with real outfitters more relevant?
+* outfitter screen available on any planet, limited to what's on your ships and in cargo if no Outfitter present, possibly mass limits to keep planets with real outfitters more relevant?  
+likely too complicated for it's actual utility
 
 * add brake key to halt flagship, consider braking using hold fleet button?
 
@@ -102,13 +104,10 @@ should this rearrange the ships permanently like dragging does?
 
 * allow planets to move very slowly and also time to pass while sitting in a system
 
-* selecting multiple ships in shipyard should display total value somewhere, possibly also in outfitter  
-a reasonable solution to avoid UI squish is to just display the total during selling confirmation  
-NOTE: determine what happens to the confirmation dialogue if you sell a massive number of ships at once
-
 * 'total:' row in bank tab might as well be a 'totals:' row and display total principals as well as payments
 
-* outfitter panel of map screen should have tick boxes for outfits to filter locations, enhancement of very low priority
+* outfitter panel of map screen should have tick boxes for outfits to filter locations  
+enhancement of very low priority
 
 ##question
 
@@ -121,8 +120,6 @@ NOTE: determine what happens to the confirmation dialogue if you sell a massive 
 * Fighters you capture seem to need to land on a planet before they'll recharge/repair in your bays, I guess 'ownership' doesn't happen until you land, like swizzle color change, is this intended?  
 Check if bay regen is based off parent's shield and hull regen 
 
-* escorts repair escorts but not the player, intentional in case you want to avoid attracting attention until the battle ends? should escorts refuel the player without asking as well?
-
 ##content
 * Korath Raiders use Intrusion Countermeasure outfit which has quarg icon and flavor text
 
@@ -131,8 +128,9 @@ according to ships.txt barb has a variant name but the shop isn't using it
 
 * Algenib's syndicate fleet presence is too high considering it's two jumps into pirate territory after an empty system and its merchant presence is also strange, bringing goods to the planet makes sense to a degree but everyone nearby will attack merchants
 
-* add a ship defibrillator outfit that will bring your ship back online after being disabled for a duration and possibly also give a small amount of hull repair in general
+* add a ship defibrillator outfit that will bring your ship back online after being disabled for a duration and possibly also give a small amount of hull repair in general  
+redundant, though still good for variety, if escorts become able to repair player atuomatically
 
 ##internals
 
-* commonly a stat is desired for the player's fleet which means a lot of for loop repetition in the codewith slight variations, see if it's reasonable to create a playerfleet or fleetstat class to hold these commonalities as functions
+* commonly a stat is desired for the player's fleet which means a lot of for loop repetition in the code with slight variations, see if it's reasonable to create a playerfleet or fleetstat class to hold these commonalities as functions
