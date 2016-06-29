@@ -111,6 +111,8 @@ enhancement of very low priority
 
 ##question
 
+* main menu map and missions map use slightly different colors or some sort of feathering which affects route line width and colors, intended?
+
 * since it has demarcations, check to see if some unreasonable fuel total breaks the fuel indicator in the main ui
 
 * game uses a concerning amount of fixed numbers in ui drawing, determine if they're just convenient and are actually scaled and if not consider options for scaleable UI
