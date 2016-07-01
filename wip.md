@@ -133,6 +133,8 @@ according to ships.txt barb has a variant name but the shop isn't using it
 * add a ship defibrillator outfit that will bring your ship back online after being disabled for a duration and possibly also give a small amount of hull repair in general  
 redundant, though still good for variety, if escorts become able to repair player atuomatically
 
+* the number of nanobots in a system should increase over time if they are able to do hull damage to shipss
+
 ##internals
 
 * commonly a stat is desired for the player's fleet which means a lot of for loop repetition in the code with slight variations, see if it's reasonable to create a playerfleet or fleetstat class to hold these commonalities as functions
