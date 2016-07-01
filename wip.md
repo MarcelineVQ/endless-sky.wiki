@@ -33,6 +33,8 @@ if a ship can't eventually make it to the same path as the player its fuel shoul
 
 ##mechanics
 
+* with autofire, when a ship has a variety of shot speeds which affect its aiming lead it should prefer to pick a lead that gives the best dps, if your ship has two beam laser and an energy blaster the lead for the blaster will tend to cause the lasers to not hit the target
+
 * an escort ship refueling on a planet during a journey should recharge shields and possibly hull
 
 * ships spawned by escort missions stay in the system if you disable them and land, random spawn ships disappear when you land, oddity
