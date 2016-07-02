@@ -33,7 +33,13 @@ if a ship can't eventually make it to the same path as the player its fuel shoul
 
 ##mechanics
 
-* with autofire, when a ship has a variety of shot speeds which affect its aiming lead it should prefer to pick a lead that gives the best dps, if your ship has two beam laser and an energy blaster the lead for the blaster will tend to cause the lasers to not hit the target
+* the effectiveness of interference plating should depend on cargo hold size, or ship mass to make it more general since there's both illegal cargo and illegal outfits  
+currently it's just a flat equation, which when true means the scan fails:  
+`Random::Real() > 1. / (1. + ship->Attributes().Get("scan interference"))` where Random::Real is between 0 and 1  
+this means as your plating increases the likelihood of the random number being the larger, and the scan failing, increases
+
+* with autofire, when a ship has a variety of shot speeds which affect its aiming lead it should prefer to pick a lead that gives the best dps, if your ship has two beam laser and an energy blaster the lead for the blaster will tend to cause the lasers to not hit the target  
+is this based on range?
 
 * an escort ship refueling on a planet during a journey should recharge shields and possibly hull
 
