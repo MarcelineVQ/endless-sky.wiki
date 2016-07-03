@@ -2,6 +2,8 @@
 
 ##bugs
 
+* pressing buttons while in the map menu passes them through to the main menu, e.g. you can turn off autopilot by pressing arrow keys or a on the map
+
 * you can load an unlimited amount of ammo on one ship, probably related to CargoHold::Transfer dealing in whole numbers when ammo mass is fractional
 
 * extra crew hired for your other ships, while not contributing to anything on the hire screen or crew salaries, seems to be counting against space for being able to accept missions
