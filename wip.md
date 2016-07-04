@@ -83,6 +83,8 @@ f
 
 ##enhancements
 
+* planetary storage facilities for outfits you might want to keep in reserve
+
 * mission escorts should show up in the info panel ship list
 
 * the outfit scanner should arrange things by category
