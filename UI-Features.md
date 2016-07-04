@@ -26,3 +26,7 @@ You can shift+click to carefully plan your route on the map screen
 
 * You can specify numbers in game with upper or lower case letter modifiers: 1K, 2m, 3B, etc, this is primarily useful for loans.
 * You can specify numbers in mission files using scientific shorthand: 1e6
+
+# tips n tricks
+
+* boarding an enemy vessel with your flagship will steal the enemie's fuel
