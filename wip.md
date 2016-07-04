@@ -2,6 +2,8 @@
 
 ##bugs
 
+* boarding menu doesn't show fractional ammo weights
+
 * undocked fighters disappear from the game when you land
 
 * it seems like if you leave an escort waiting for fighters to dock it will stay in the system waiting for them to dock forver and since they never do
