@@ -2,6 +2,8 @@
 
 ##bugs
 
+* escorts can ask for refuels from friendly races you don't know the language of
+
 * boarding menu doesn't show fractional ammo weights
 
 * undocked fighters disappear from the game when you land
