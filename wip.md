@@ -6,7 +6,7 @@
 
 * boarding menu doesn't show fractional ammo weights
 
-* undocked fighters disappear from the game when you take off, are they being 'sold' by accident?
+* undocked fighters disappear from the game when you take off, they being 'sold due to being out of space' by accident
 
 * it seems like if you leave an escort waiting for fighters to dock it will stay in the system waiting for them to dock forver and since they never do
 
