@@ -77,6 +77,8 @@ f
 
 ##enhancements
 
+* shipyard/outfitter/infopanel should tell you how many ships you have selected
+
 * the space port button should have an icon (!) displayed when a mission is available there, I found the free worlds mission very difficult to start because I didn't know I had to click on a spaceport at all
 
 * create a travel route by dragging the mouse
