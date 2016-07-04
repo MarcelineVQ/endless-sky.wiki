@@ -2,6 +2,10 @@
 
 ##bugs
 
+* undocked fighters disappear from the game when you land
+
+* it seems like if you leave an escort waiting for fighters to dock it will stay in the system waiting for them to dock forver and since they never do
+
 * pressing buttons while in the map menu passes them through to the main menu, e.g. you can turn off autopilot by pressing arrow keys or a on the map
 
 * you can load an unlimited amount of ammo on one ship, probably related to CargoHold::Transfer dealing in whole numbers when ammo mass is fractional
