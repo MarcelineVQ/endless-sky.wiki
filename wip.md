@@ -39,8 +39,6 @@ if a ship can't eventually make it to the same path as the player its fuel shoul
 
 ##mechanics
 
-* the outfit scanner should arrange things by category
-
 * the effectiveness of interference plating should depend on cargo hold size, or ship mass to make it more general since there's both illegal cargo and illegal outfits  
 currently it's just a flat equation, which when true means the scan fails:  
 `Random::Real() > 1. / (1. + ship->Attributes().Get("scan interference"))` where Random::Real is between 0 and 1  
@@ -80,6 +78,10 @@ f
 * escorts should repair the player out of combat
 
 ##enhancements
+
+* mission escorts should show up in the info panel ship list
+
+* the outfit scanner should arrange things by category
 
 * shipyard/outfitter/infopanel should tell you how many ships you have selected
 
