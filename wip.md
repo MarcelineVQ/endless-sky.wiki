@@ -2,8 +2,6 @@
 
 ##bugs
 
-* escorts can ask for refuels from friendly races you don't know the language of
-
 * boarding menu doesn't show fractional ammo weights
 
 * undocked fighters disappear from the game when you take off, they being 'sold due to being out of space' by accident
@@ -42,6 +40,8 @@ if a ship can't eventually make it to the same path as the player its fuel shoul
 * recently when I came back into the system a disabled enemy ship ended up located over a station it could land on and it seemed to try it a few times before drifting off it, the ship was disabled though
 
 ##mechanics
+
+* escorts can ask for refuels from friendly races you don't know the language of, kind of odd but who knows what races you've hired
 
 * the effectiveness of interference plating should depend on cargo hold size, or ship mass to make it more general since there's both illegal cargo and illegal outfits  
 currently it's just a flat equation, which when true means the scan fails:  
