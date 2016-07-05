@@ -2,6 +2,8 @@
 
 ##bugs
 
+* there seems to be cases where an empty target causes ships to fly off into the wild blue yonder
+
 * boarding menu doesn't show fractional ammo weights
 
 * undocked fighters disappear from the game when you take off, they being 'sold due to being out of space' by accident
