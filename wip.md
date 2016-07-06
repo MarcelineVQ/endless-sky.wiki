@@ -165,6 +165,8 @@ redundant, though still good for variety, if escorts become able to repair playe
 
 * the number of nanobots in a system should increase over time if they are able to do hull damage to shipss
 
+* varu k'est has a typo in the description, spare
+
 ##internals
 
 * commonly a stat is desired for the player's fleet which means a lot of for loop repetition in the code with slight variations, see if it's reasonable to create a playerfleet or fleetstat class to hold these commonalities as functions
