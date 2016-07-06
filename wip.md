@@ -43,6 +43,10 @@ if a ship can't eventually make it to the same path as the player its fuel shoul
 
 ##mechanics
 
+* clicking on a ship twice to go to the ship info panel while landed should count mouseup's not mousedowns, so you can drag a selected ship
+
+* capital ship should change when moved in the info panel list, otherwise park/unpark is kinda odd
+
 * escorts can ask for refuels from friendly races you don't know the language of, kind of odd but who knows what races you've hired
 
 * the effectiveness of interference plating should depend on cargo hold size, or ship mass to make it more general since there's both illegal cargo and illegal outfits  
