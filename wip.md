@@ -2,6 +2,8 @@
 
 ##bugs
 
+* there are oddities related to unparking ships that aren't in the same system as you, specifically fighters
+
 * mission escorts can refuel at planets you can't
 
 * there seems to be cases where an empty target causes ships to fly off into the wild blue yonder
