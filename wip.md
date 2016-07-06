@@ -173,6 +173,8 @@ redundant, though still good for variety, if escorts become able to repair playe
 
 * varu k'est has a typo in the description, spare
 
+* Flycatch is under interceptor but it has no interstellar systems
+
 ##internals
 
 * commonly a stat is desired for the player's fleet which means a lot of for loop repetition in the code with slight variations, see if it's reasonable to create a playerfleet or fleetstat class to hold these commonalities as functions
