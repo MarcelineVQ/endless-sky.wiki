@@ -2,6 +2,8 @@
 
 ##bugs
 
+* mission escorts can refuel at planets you can't
+
 * there seems to be cases where an empty target causes ships to fly off into the wild blue yonder
 
 * boarding menu doesn't show fractional ammo weights
