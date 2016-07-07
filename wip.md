@@ -2,28 +2,25 @@
 
 ##bugs
 
-* if you land on a planet while an escort is refueling on another planet it won't fill up  
+* recently I stole a navy carrier and left the system to make the navy friendly again, when I came back right away its drones docked with it before I left the system though I didn't own them
+
+* ships whose only thrusters are reverse can't move in normal cases, basically all it can do is turn and stop for jumps while in the same system as the player
+
+* if you land on a planet while an escort is refueling on another planet it will recharge shields and hull if able but it won't fill up fuel  
 this could be added to TakeOff to refuel ships which are landed on other planets where able
 
-* there are oddities related to unparking ships that aren't in the same system as you, specifically fighters
+* there are oddities related to unparking ships that aren't in the same system as you, specifically fighters  
+they seem to all choose one ship as parent when then fail to get loaded on other ships so they take off and sit in the system instead, when reentering the system to pick them up they all try to load en masse on one ship at a time, suggesting the parent issue
 
-* mission escorts can refuel at planets you can't
+* mission escorts can refuel at planets you can't, there's no real reason for unfettered to be okay with a navy escort refueling if they don't like you
 
 * there seems to be cases where an empty target causes ships to fly off into the wild blue yonder
 
-* boarding menu doesn't show fractional ammo weights
+* it seems like if you leave an escort waiting for fighters to dock it will stay in the system waiting for them to dock forever since they don't seem to be able to when you're not present
 
-* undocked fighters disappear from the game when you take off, they being 'sold due to being out of space' by accident
-
-* it seems like if you leave an escort waiting for fighters to dock it will stay in the system waiting for them to dock forver and since they never do
-
-* pressing buttons while in the map menu passes them through to the main menu, e.g. you can turn off autopilot by pressing arrow keys or a on the map
-
-* you can load an unlimited amount of ammo on one ship, probably related to CargoHold::Transfer dealing in whole numbers when ammo mass is fractional
+* pressing certain buttons while in the map panel passes them through to the main panel, e.g. you can turn off autopilot by pressing any of the AutopilotCancelKeys while on the map. Since AutopilotCancelKeys are only available in AI.cpp it means that map key presses are bleeding through to AI::UpdateKeys
 
 * extra crew hired for your other ships, while not contributing to anything on the hire screen or crew salaries, seems to be counting against space for being able to accept missions
-
-* from the non-fullscreen panels accessible from the planet panel (trade, bank, etc), when a 'd' key check creates a confirmation dialogue the ui doesn't pop correctly - fixed in https://github.com/MarcelineVQ/endless-sky/tree/outfitter-respect-mission-passengers
 
 * the sell-off warning for outfits will check if your total space works but doesn't take into account being able to fit everything in real ship holds. items not fitting in this fashion will be sold without warning. recommend to abstract out the ship-cargoloading code to be used in this check as well as actual loading of ship cargo  
 e.g.: 3 sparrows (15 cargo each) can not take off with 2 Liquid Nitrogen Coolers (20 space each), despite their 45 cargo space holding 2 coolers as a total. Because the total can be held no warning will be issued.  
@@ -43,16 +40,13 @@ similar situation when I have two ships stranded in the kor system
 apparently the drawing logic for travel plans is based on ships hyperspace type and fuel totals, the strange color is because the disabled ships has the fuel to make that jump even though it can't do it until it's repaired  
 if a ship can't eventually make it to the same path as the player its fuel shouldn't play a role in the coloring, if anything the route should be solid yellow since part of your fleet can make none of the motions, e.g. capturing a kor mereti/sestor ship and your fleet leaving kor space.
 
-* in the shipyard/oufitter mechanics tooltips can show up when you hover over the buy/sell/leave buttons if your fleet is large enough that the fleet/ship-info section can be scrolled.  
-^ possible fix example https://github.com/endless-sky/endless-sky/pull/850/files
-
 * recently when I came back into the system a disabled enemy ship ended up located over a station it could land on and it seemed to try it a few times before drifting off it, the ship was disabled though
 
 ##mechanics
 
 * clicking on a ship twice to go to the ship info panel while landed should count mouseup's not mousedowns, so you can drag a selected ship
 
-* capital ship should change when moved in the info panel list, otherwise park/unpark is kinda odd
+* capital ship should change right away when moved in the info panel list, otherwise park/unpark is kinda odd
 
 * escorts can ask for refuels from friendly races you don't know the language of, kind of odd but who knows what races you've hired
 
@@ -64,12 +58,12 @@ this means as your plating increases the likelihood of the random number being t
 * with autofire, when a ship has a variety of shot speeds which affect its aiming lead it should prefer to pick a lead that gives the best dps, if your ship has two beam laser and an energy blaster the lead for the blaster will tend to cause the lasers to not hit the target  
 is this based on range?
 
-* an escort ship refueling on a planet during a journey should recharge shields and possibly hull
+* an escort ship refueling on a planet during a journey should recharge shields and possibly hull, especially if the date ticks over during
 
 * ships spawned by escort missions stay in the system if you disable them and land, random spawn ships disappear when you land, oddity
 
 * during escort missions you should have to wait for escorts to be ready to jump, in a similar way to how your fleet must wait for you when you hold 'j', escorted ships are essentially invulnerable if you're not in the same system as them so a mechanic to make them spend more time with you like this should be desirable
-f
+
 * a lot of file related code doesn't care about the extension of the file it reads as long as it ends in a 3 letter extension, saves typically
 
 * capturing a ship before it releases its fighters (and probably drones) will jettison the fighters, which makes sense for manned craft but what about unmanned?
@@ -78,7 +72,7 @@ f
 
 * dead ships shouldn't cause yellow course plotting, they're dead not 'unable to jump' or 'out of fuel' - fixed in branch 'travel-route-fixes'
 
-* outfitter should check if you have a slot free to equip a weapon/turret before saying you can't buy it or don't have space for it
+* outfitter should check if you have a slot free to equip a weapon/turret before saying you don't have space for it
 
 * enemy ships should try to capture you when you're disabled, otherwise why have a capture defense stat for the player
 
@@ -91,8 +85,6 @@ f
 * you can scroll the outfits/ships farther with arrow keys than mousewheel in shopscreen
 
 * hold position should probably hold a position, not just halt
-
-* escorts should repair the player out of combat
 
 ##enhancements
 
