@@ -2,6 +2,8 @@
 
 ##bugs
 
+* game should inform you when you fail to board due to being cloaked, shouldn't prevent it though in case you want to get in close with 'b' then drop cloak to board at last second
+
 * cloaking device that runs out of fuel will fail to cloak you and continue to drain fuel, should turn off with out of fuel message so your fuel can recharge if it can
 
 * ships sometimes jitter in place and blur, turning might need a fudge factor
