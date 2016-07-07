@@ -56,6 +56,8 @@ if a ship can't eventually make it to the same path as the player its fuel shoul
 
 ##mechanics
 
+* the claoking shader isn't very interesting, consider some sort of transperency and/or wavyness in motion
+
 * you can park fighters or drones so fighters and drones should be forced to park instead of being sold off if they can't take off with you?
 
 * clicking on a ship twice to go to the ship info panel while landed should count mouseup's not mousedowns, so you can drag a selected ship
