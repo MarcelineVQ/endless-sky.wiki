@@ -46,6 +46,8 @@ if a ship can't eventually make it to the same path as the player its fuel shoul
 
 ##mechanics
 
+* you can park fighters or drones so fighters and drones should be forced to park instead of being sold off if they can't take off with you?
+
 * clicking on a ship twice to go to the ship info panel while landed should count mouseup's not mousedowns, so you can drag a selected ship
 
 * capital ship should change right away when moved in the info panel list, otherwise park/unpark is kinda odd  
