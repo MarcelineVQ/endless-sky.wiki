@@ -48,7 +48,9 @@ if a ship can't eventually make it to the same path as the player its fuel shoul
 
 * clicking on a ship twice to go to the ship info panel while landed should count mouseup's not mousedowns, so you can drag a selected ship
 
-* capital ship should change right away when moved in the info panel list, otherwise park/unpark is kinda odd
+* capital ship should change right away when moved in the info panel list, otherwise park/unpark is kinda odd  
+it does change, what is odd is moving a parked ship to be flagship, taking off will not choose that ship as your flagship automatically  
+either unpark ships moved to the top right away or allow leaving in a parked ship if it's the first ship in the list
 
 * escorts can ask for refuels from friendly races you don't know the language of, kind of odd but who knows what races you've hired
 
