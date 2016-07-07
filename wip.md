@@ -2,6 +2,8 @@
 
 ##bugs
 
+* quarg wardragon ran out of fuel in Feroteri, not sure if it's friends left without or or why it was still there
+
 * sometimes the travel route is blank despite actually having a route set
 
 * recently I stole a navy carrier and left the system to make the navy friendly again, when I came back right away its drones docked with it before I left the system though I didn't own them
