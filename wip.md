@@ -2,6 +2,8 @@
 
 ##bugs
 
+* large battles in mesuket are causing framerate lag issues with low reported cpu and gpu use, posibly a single thread chokepoint somewhere. these battles involved a large number of mines
+
 * game should inform you when you fail to board due to being cloaked, shouldn't prevent it though in case you want to get in close with 'b' then drop cloak to board at last second
 
 * cloaking device that runs out of fuel will fail to cloak you and continue to drain fuel, should turn off with out of fuel message so your fuel can recharge if it can
