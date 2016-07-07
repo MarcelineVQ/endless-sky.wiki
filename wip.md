@@ -2,6 +2,8 @@
 
 ##bugs
 
+* ships sometimes jitter in place and blur, turning might need a fudge factor
+
 * quarg wardragon ran out of fuel in Feroteri, not sure if it's friends left without or or why it was still there
 
 * sometimes the travel route is blank despite actually having a route set
