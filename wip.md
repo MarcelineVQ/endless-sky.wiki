@@ -2,6 +2,8 @@
 
 ##bugs
 
+* sometimes the travel route is blank despite actually having a route set
+
 * recently I stole a navy carrier and left the system to make the navy friendly again, when I came back right away its drones docked with it before I left the system though I didn't own them
 
 * ships whose only thrusters are reverse can't move in normal cases, basically all it can do is turn and stop for jumps while in the same system as the player
