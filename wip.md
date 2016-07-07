@@ -2,6 +2,9 @@
 
 ##bugs
 
+* if you land on a planet while an escort is refueling on another planet it won't fill up  
+this could be added to TakeOff to refuel ships which are landed on other planets where able
+
 * there are oddities related to unparking ships that aren't in the same system as you, specifically fighters
 
 * mission escorts can refuel at planets you can't
