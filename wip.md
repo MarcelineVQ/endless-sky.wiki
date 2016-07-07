@@ -2,6 +2,8 @@
 
 ##bugs
 
+* cloaking device that runs out of fuel will fail to cloak you and continue to drain fuel, should turn off with out of fuel message so your fuel can recharge if it can
+
 * ships sometimes jitter in place and blur, turning might need a fudge factor
 
 * quarg wardragon ran out of fuel in Feroteri, not sure if it's friends left without or or why it was still there
