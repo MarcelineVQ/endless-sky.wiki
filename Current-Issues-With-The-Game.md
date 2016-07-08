@@ -107,6 +107,8 @@ is this based on range?
 
 ##enhancements
 
+* some way to see base stats of a ship in game, you should be able to know that your stolen mereti/sestor ship has inherant ramscooping
+
 * planetary storage facilities for outfits you might want to keep in reserve
 
 * mission escorts should show up in the info panel ship list
