@@ -1,5 +1,9 @@
 ##bugs
 
+* intermittent blank landscape picture loading makes any landscape using that image not load, eg. any land using `landscape land/badlands6` if that image doesn't load no planet using it will have it  
+Likely cause is that after an image is queued it's added to the preloaded list but if the image fails to load it won't be made to load again because it's already in the preloaded list. an image can't be guaranteed to have been tried to be loaded until SpriteQueue::Finish() has returned so a check would need to come after that. Technically you could check if load worked when the file is being loaded but then you'd need a failqueue since they load asyncronously  
+this could happen for any deferred image, but only land/ images are deferred currently
+
 * large battles in mesuket are causing framerate lag issues with low reported cpu and gpu use, posibly a single thread chokepoint somewhere. these battles involved a large number of mines, but they would also have a unreal number of repeater shots so that's a possible cuplrit as well  
 revisit this when you're playing in release mode
 
