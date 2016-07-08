@@ -1,6 +1,6 @@
 # Less Known UI Features
 
-* You can rearrange turret placement on your ships in the Ship Info panel (i)
+* You can rearrange turret and weapon placement on your ships in the Ship Info panel (i)
 
 * Clicking on the landscape picture while on a planet will take you back to the planet description.
 
