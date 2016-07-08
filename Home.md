@@ -7,7 +7,7 @@ Welcome to the Endless Sky wiki! Whether you're just looking for more informatio
 ### Useful Info for Players
 * [Less Known UI Features] (https://github.com/MarcelineVQ/endless-sky/wiki/UI-Features)
 
-### Helpful items for contributors
+### Helpful Items For Contributors
 * [Game Issues] (https://github.com/MarcelineVQ/endless-sky/wiki/Current-Issues-With-The-Game)
 
 ### Fork Specific
