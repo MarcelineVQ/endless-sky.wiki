@@ -106,6 +106,14 @@ is this based on range?
 
 ##enhancements
 
+* the ability to specify the illegality and fine of an item per government
+```
+outfit "Illegal Thing"
+    illegal 1000000  #generally illegal for 1m, 0 or omitting this means only the following apply
+        "Republic" 5000000  #illegal in the republic for 5m
+        "!Drak"  #Drak don't care if you have it
+```
+
 * clicking a target on the radar should select it
 
 * some way to see base stats of a ship in game, you should be able to know that your stolen mereti/sestor ship has inherant ramscooping
