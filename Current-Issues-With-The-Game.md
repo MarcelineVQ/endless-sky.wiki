@@ -1,5 +1,3 @@
-#wip considerations for branches
-
 ##bugs
 
 * large battles in mesuket are causing framerate lag issues with low reported cpu and gpu use, posibly a single thread chokepoint somewhere. these battles involved a large number of mines, but they would also have a unreal number of repeater shots so that's a possible cuplrit as well  
