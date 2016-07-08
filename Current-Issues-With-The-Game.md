@@ -106,6 +106,8 @@ is this based on range?
 
 ##enhancements
 
+* clicking a target on the radar should select it
+
 * some way to see base stats of a ship in game, you should be able to know that your stolen mereti/sestor ship has inherant ramscooping
 
 * planetary storage facilities for outfits you might want to keep in reserve
