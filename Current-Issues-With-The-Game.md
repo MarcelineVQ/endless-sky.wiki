@@ -134,7 +134,8 @@ outfit "Illegal Thing"
 
 * shipyard/outfitter/infopanel should tell you how many ships you have selected
 
-* the space port button should have an icon (!) displayed when a mission is available there, I found the free worlds mission very difficult to start because I didn't know I had to click on a spaceport at all
+* the space port button should have an icon (!) displayed when a mission is available there, I found the free worlds mission very difficult to start because I didn't know I had to click on a spaceport at all  
+the author wasn't thrilled by this idea because these missions are supposed to be a surprise, and people have suggested it would be better to find something more to do at the spaceports than reading flavor text in order to be more likely to trigger this kind of mission
 
 * create a travel route by dragging the mouse
 
@@ -164,21 +165,20 @@ should this rearrange the ships permanently like dragging does?
 
 * no-room-for-cargo-on-liftoff dialogue was done by author, good addition but when ask occurs it just says cargo which is vague, reasonable to tell you it's dumping outfits if it is since it may be hard to get them again
 
-* allow dump-all-cargo on info screen to dump outfits if there's no regular cargo  
-
 * outfitter screen available on any planet, limited to what's on your ships and in cargo if no Outfitter present, possibly mass limits to keep planets with real outfitters more relevant?  
-likely too complicated for it's actual utility
+likely too complicated for its actual utility
 
-* add brake key to halt flagship, consider braking using hold fleet button?
+* add brake key to halt flagship, considered braking using hold fleet button but if you want your fleet to remain in another system this would likely cause them to move around while you're toggling your halt
 
 * prioritize boarding by ship value in some reasonable way, alt b?
 
-* allow planets to move very slowly and also time to pass while sitting in a system
+* allow planets to move very slowly and also time to pass while sitting in a system? the mechanics exist already so likely the author has considered this and didn't implement it on purpose
 
 * 'total:' row in bank tab might as well be a 'totals:' row and display total principals as well as payments
 
 * outfitter panel of map screen should have tick boxes for outfits to filter locations  
-enhancement of very low priority
+enhancement of very low priority  
+alternatively one could use ctrl+click to select multiple outfits and show outfitters that have all of them
 
 ##question
 
