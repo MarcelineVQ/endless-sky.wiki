@@ -193,8 +193,10 @@ alternatively one could use ctrl+click to select multiple outfits and show outfi
 
 * ship turning can be quite jittery when performing a boarding dock, possibly occurs with faster turn speeds, look for solutions to this
 
-* Fighters you capture seem to need to land on a planet before they'll recharge/repair in your bays, I guess 'ownership' doesn't happen until you land, like swizzle color change, is this intended?  
+* Fighters you capture seem to need to land on a planet before they'll recharge/repair in your bays, I guess 'ownership' doesn't happen until you land, like swizzle color change, is this intended? is this reproduceable?  
 Check if bay regen is based off parent's shield and hull regen 
+
+* weapons capable of hitting multiple ships at once in a line, weapons that aren't stopped by the first thing they hit in other words
 
 ##content
 
