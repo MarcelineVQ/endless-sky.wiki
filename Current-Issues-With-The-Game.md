@@ -111,6 +111,8 @@ is this based on range?
 
 ##enhancements
 
+* galaxies should probably segregate, you can technically scroll to the pug galaxy if you drag the map to just the right spot because it's all one giant map
+
 * the ability to specify the illegality and fine of an item per government
 ```
 outfit "Illegal Thing"
