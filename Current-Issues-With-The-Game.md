@@ -5,17 +5,18 @@ Likely cause is that after an image is queued it's added to the preloaded list b
 this could happen for any deferred image, but only land/ images are deferred currently
 
 * large battles in mesuket are causing framerate lag issues with low reported cpu and gpu use, posibly a single thread chokepoint somewhere. these battles involved a large number of mines, but they would also have a unreal number of repeater shots so that's a possible cuplrit as well  
-revisit this when you're playing in release mode
+this is occurring in debug mode so it's not at all shocking but could be indicative of chokepoints
 
 * game should inform you when you fail to board due to being cloaked, shouldn't prevent it though in case you want to get in close with 'b' then drop cloak to board at last second
 
-* cloaking device that runs out of fuel will fail to cloak you and continue to drain fuel, should turn off with out of fuel message so your fuel can recharge if it can
+* cloaking device that runs out of fuel will fail to cloak you and continue to drain fuel, should turn off with out of fuel message so your fuel can recharge if it can  
+technically you could run a play where when you're near to the system center your ramscoops push enough fuel to keep you cloaked and you fly in an out of range to mess with enemies, but it's not exactly hard to press 'c' so it should really just shut off when empty
 
-* ships sometimes jitter in place and blur, turning might need a fudge factor
+* ships sometimes jitter in place and blur, turning might need a fudge factor or blurring might need one
 
-* quarg wardragon ran out of fuel in Feroteri, not sure if it's friends left without or or why it was still there
+* quarg wardragon ran out of fuel in Feroteri, left when I refueled it, not sure if its friends left without or or why it was still there
 
-* sometimes the travel route is blank despite actually having a route set
+* sometimes the travel route is blank despite actually having a route set, possibly happens from messing with the m button often during travel?
 
 * recently I stole a navy carrier and left the system to make the navy friendly again, when I came back right away its drones docked with it before I left the system though I didn't own them
 
