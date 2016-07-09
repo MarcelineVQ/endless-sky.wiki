@@ -1,5 +1,8 @@
 # Less Known UI Features
 
+* Crew are able to make use of one offensive stat increaser and one defensive stat increaser each and will choose the best available of what you have installed. Crew have base stats of 1 attack and 2 defense each.
+If your ship has Laser Rifle, Nerve Gas, Security Station, and Pug Biodefenses your crewman's attack is 3.8 and defense is 252 because Nerve Gas was chosen for it's attack increase and Pug Biodefense was chosen for it's defense increase. Notice that Nerve Gas's .8 defense was discarded because Pug Biodefense was higher.
+
 * You can rearrange turret and weapon placement on your ships in the Ship Info panel (i)
 
 * Clicking on the landscape picture while on a planet will take you back to the planet description.
