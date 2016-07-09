@@ -12,7 +12,7 @@ this is occurring in debug mode so it's not at all shocking but could be indicat
 * cloaking device that runs out of fuel will fail to cloak you and continue to drain fuel, should turn off with out of fuel message so your fuel can recharge if it can  
 technically you could run a play where when you're near to the system center your ramscoops push enough fuel to keep you cloaked and you fly in an out of range to mess with enemies, but it's not exactly hard to press 'c' so it should really just shut off when empty
 
-* ships sometimes jitter in place and blur, turning might need a fudge factor or blurring might need one
+* ships sometimes jitter in place and blur, turning might need a fudge factor or blurring might need one or there's possibly a rounding issue when deciding which direction to face since this happens most when the ships don't have targets and are mimicking the player's actions
 
 * quarg wardragon ran out of fuel in Feroteri, left when I refueled it, not sure if its friends left without or or why it was still there
 
