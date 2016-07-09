@@ -194,6 +194,9 @@ enhancement of very low priority
 Check if bay regen is based off parent's shield and hull regen 
 
 ##content
+
+* neutron weaponry that kills the crew of a ship, seriously overpowered and I can't imagine how you'd balance it but it's a well known sci-fi thing
+
 * Korath Raiders use Intrusion Countermeasure outfit which has quarg icon and flavor text
 
 * barb proton variant should have a slightly different name than barb to make it apparent it's different and not an error in data  
