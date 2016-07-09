@@ -1,8 +1,5 @@
 # Less Known UI Features
 
-* Crew are able to make use of one offensive stat increaser and one defensive stat increaser each and will choose the best available of what you have installed. Crew have base stats of 1 attack and 2 defense each.
-If your ship has Laser Rifle and Fragmentation Grenades your crewman's attack is 2.3 and defense is 2.8 because Fragmentation Grenades' attack was higher and Laser Rifle's defense was higher. Notice that Fragmentation Grenades' .3 defense was discarded because Laser Rifle's defense was better.
-
 * You can rearrange turret and weapon placement on your ships in the Ship Info panel (i)
 
 * Clicking on the landscape picture while on a planet will take you back to the planet description.
@@ -35,3 +32,6 @@ You can shift+click to carefully plan your route on the map screen
 # tips n tricks
 
 * boarding an enemy vessel with your flagship will steal the enemie's fuel
+
+* Crew are able to make use of one offensive stat increaser and one defensive stat increaser each and will choose the best available of what you have installed. Crew have base stats of 1 attack and 2 defense each.
+If your ship has Laser Rifle and Fragmentation Grenades your crewman's attack is 2.3 and defense is 2.8 because Fragmentation Grenades' attack was higher and Laser Rifle's defense was higher. Notice that Fragmentation Grenades' .3 defense was discarded because Laser Rifle's defense was better.
