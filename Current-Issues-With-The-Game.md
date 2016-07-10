@@ -185,6 +185,8 @@ likely too complicated for its actual utility
 enhancement of very low priority  
 alternatively one could use ctrl+click to select multiple outfits and show outfitters that have all of them
 
+* weapons capable of hitting multiple ships at once in a line, weapons that aren't stopped by the first thing they hit in other words
+
 ##question
 
 * main menu map and missions map use slightly different colors or some sort of feathering which affects route line width and colors, intended?
@@ -197,8 +199,6 @@ alternatively one could use ctrl+click to select multiple outfits and show outfi
 
 * Fighters you capture seem to need to land on a planet before they'll recharge/repair in your bays, I guess 'ownership' doesn't happen until you land, like swizzle color change, is this intended? is this reproduceable?  
 Check if bay regen is based off parent's shield and hull regen 
-
-* weapons capable of hitting multiple ships at once in a line, weapons that aren't stopped by the first thing they hit in other words
 
 ##content
 
