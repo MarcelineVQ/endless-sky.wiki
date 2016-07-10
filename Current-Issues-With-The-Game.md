@@ -61,6 +61,8 @@ if a ship can't eventually make it to the same path as the player its fuel shoul
 
 ##mechanics
 
+* autofire will shoot at boarded targets you undock from, AI also tend to do this but that doesn't mean the player would prefer it
+
 * [pay all] should probably ask for confirmation
 
 * the claoking shader isn't very interesting, consider some sort of transperency and/or wavyness in motion
