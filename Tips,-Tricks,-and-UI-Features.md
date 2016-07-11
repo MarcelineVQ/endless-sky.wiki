@@ -27,9 +27,11 @@ You can shift+click to carefully plan your route on the map screen
 * ctrl, shift, and alt, will modify the amount of items you are buying or selling, this includes crew, ships, and outfits!
 
 * You can specify numbers in game with upper or lower case letter modifiers: 1K, 2m, 3B, etc, this is primarily useful for loans.
-* You can specify numbers in mission files using scientific shorthand: 1e6
+* You can specify numbers in mission files using exponent shorthand: 1e6
 
-# tips n tricks
+# Tips 'N Tricks
+
+* Missile tracking types do matter, infrared tracks better if your ship is currently hot, Optical tracks based on a target's mass, and Radar is mitigated by radar jamming outfits.
 
 * boarding an enemy vessel with your flagship will steal the enemie's fuel
 
