@@ -21,7 +21,8 @@ technically you could run a play where when you're near to the system center you
 
 * recently I stole a navy carrier and left the system to make the navy friendly again, when I came back right away its drones docked with it before I left the system though I didn't own them
 
-* ships whose only thrusters are reverse can't move in normal cases, basically all it can do is turn and stop for jumps while in the same system as the player, why can the drak do this?
+* ships whose only thrusters are reverse can't move in normal cases, basically all it can do is turn and stop for jumps while in the same system as the player, why can the drak do this?  
+ingeniously the drak have a turret that seems to push them backwards each shot as long as it's trained on an enemy
 
 * if you land on a planet while an escort is refueling on another planet it will recharge shields and hull if able but it won't fill up fuel  
 this could be added to TakeOff to refuel ships which are landed on other planets where able
