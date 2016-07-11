@@ -64,6 +64,8 @@ if a ship can't eventually make it to the same path as the player its fuel shoul
 
 ##mechanics
 
+* you take off and don't have room for fighters but ships parked on the planet do they should store them
+
 * ships not in your system due to being out of fuel should travel to their system's centers to maximize ramscooping
 
 * autofire will shoot at boarded targets you undock from, AI also tend to do this but that doesn't mean the player would prefer it
