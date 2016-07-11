@@ -5,7 +5,7 @@ __This wiki is a copy from https://github.com/endless-sky/endless-sky made to ho
 Welcome to the Endless Sky wiki! Whether you're just looking for more information on how to play the game, or whether you're hoping to help to modify and expand the game's universe by contributing your own stories and artwork, the links below should help you get started.
 
 ### Useful Info for Players
-* [Less Known UI Features] (https://github.com/MarcelineVQ/endless-sky/wiki/UI-Features)
+* [Tips, Tricks, and Obscure UI Features] (https://github.com/MarcelineVQ/endless-sky/wiki/Tips,-Tricks,-and-UI-Features)
 
 ### Helpful Items For Contributors
 * [Game Issues] (https://github.com/MarcelineVQ/endless-sky/wiki/Current-Issues-With-The-Game)
