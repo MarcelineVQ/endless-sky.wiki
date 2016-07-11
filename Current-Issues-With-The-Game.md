@@ -64,6 +64,8 @@ if a ship can't eventually make it to the same path as the player its fuel shoul
 
 ##mechanics
 
+* no one seems to care if you're flying an unliscenced ship despite outfits referencing that as an issue
+
 * you take off and don't have room for fighters but ships parked on the planet do they should store them
 
 * ships not in your system due to being out of fuel should travel to their system's centers to maximize ramscooping
