@@ -198,6 +198,10 @@ alternatively one could use ctrl+click to select multiple outfits and show outfi
 
 * weapons capable of hitting multiple ships at once in a line, weapons that aren't stopped by the first thing they hit in other words
 
+* damage-over-time weapon attribute
+
+* conditional damage, such as hull or shield %, enabling something like a missile that doesn't detonate when the target's hull is low enough to be disabled
+
 ##question
 
 * main menu map and missions map use slightly different colors or some sort of feathering which affects route line width and colors, intended?
@@ -212,6 +216,7 @@ alternatively one could use ctrl+click to select multiple outfits and show outfi
 Check if bay regen is based off parent's shield and hull regen 
 
 ##content
+
 
 * neutron weaponry that kills the crew of a ship, seriously overpowered and I can't imagine how you'd balance it but it's a well known sci-fi thing
 
