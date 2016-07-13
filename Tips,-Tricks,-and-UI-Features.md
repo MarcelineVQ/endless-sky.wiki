@@ -29,6 +29,8 @@ You can shift+click to carefully plan your route on the map screen
 * You can specify numbers in game with upper or lower case letter modifiers: 1K, 2m, 3B, etc, this is primarily useful for loans.
 * You can specify numbers in mission files using exponent shorthand: 1e6
 
+* in debug mode `./endless-sky --debug` you can press backtick \` to pause the game and toggling capslock will lower the framerate
+
 # Tips 'N Tricks
 
 * Missile tracking types do matter, infrared tracks better if your ship is currently hot, Optical tracks based on a target's mass, and Radar is mitigated by radar jamming outfits.
