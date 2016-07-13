@@ -126,6 +126,8 @@ is this based on range?
 
 ##enhancements
 
+* flagship should be parkable but it moves the next non-selected ship to the top of the list?
+
 * galaxies should probably segregate, you can technically scroll to the pug galaxy if you drag the map to just the right spot because it's all one giant map. it's not an issue itself but it would be easier for content creators to not have to look up  where other galaxies are
 
 * the ability to specify the illegality and fine of an item per government
