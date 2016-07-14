@@ -196,7 +196,7 @@ likely too complicated for its actual utility
 enhancement of very low priority  
 alternatively one could use ctrl+click to select multiple outfits and show outfitters that have all of them
 
-* weapons capable of hitting multiple ships at once in a line, weapons that aren't stopped by the first thing they hit in other words
+* weapons capable of hitting multiple ships at once in a line, weapons that aren't stopped by the first thing they hit in other words. should asteroids count as ship hits or stop it?
 `lance 3` weapon will strike though up to 3 ships
 
 * weapons whose projectiles go right to the target or only hit things near the target, it seems like the gridfire turret was intended to hit its target directly based on how it looks visually but it will still hit intervening targets
