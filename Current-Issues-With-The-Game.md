@@ -1,5 +1,7 @@
 ##bugs
 
+* being overtop of a non-landable planet will trigger the "you can't land here for x reason" message even if you have a landing target already
+
 * going to the map screen and changing your route while powering up for a jump results in a reset route post-jump and a message saying you can't jump to the selected system, changing your route while powering down from a jump doesn't do this and simply adopts the new path
 
 * intermittent blank landscape picture loading makes any landscape using that image not load, eg. any land using `landscape land/badlands6` if that image doesn't load no planet using it will have it  
