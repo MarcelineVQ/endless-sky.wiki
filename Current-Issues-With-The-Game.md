@@ -140,7 +140,7 @@ outfit "Illegal Thing"
         "!Drak"  #Drak don't care if you have it
 ```
 
-* clicking a target on the radar should select it
+* clicking a target on the radar could select it
 
 * some way to see base stats of a ship in game, you should be able to know that your stolen mereti/sestor ship has inherant ramscooping
 
@@ -208,6 +208,8 @@ alternatively one could use ctrl+click to select multiple outfits and show outfi
 `dot [<total damage>] [<duration> default 15s]`
 
 * conditional damage, such as hull or shield %, enabling something like a missile that doesn't detonate when the target's hull is low enough to be disabled
+
+* mission conditions and text substitutions should have access to your flagship's attributes and fleet attribute totals
 
 ##question
 
