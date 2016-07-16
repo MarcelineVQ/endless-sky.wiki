@@ -68,6 +68,8 @@ if a ship can't eventually make it to the same path as the player its fuel shoul
 
 ##mechanics
 
+* The text for planet names in the map minimap can overlap the frame if large enough, specifically noticeable with Scheat, Charybdis Station
+
 * no one seems to care if you're flying an unliscenced ship despite outfits referencing that as an issue
 
 * you take off and don't have room for fighters but ships parked on the planet do they should store them
