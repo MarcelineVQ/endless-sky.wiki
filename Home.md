@@ -7,7 +7,10 @@ Welcome to the Endless Sky wiki! Whether you're just looking for more informatio
 ### Useful Info for Players
 * [Tips, Tricks, and Obscure UI Features] (https://github.com/MarcelineVQ/endless-sky/wiki/Tips,-Tricks,-and-UI-Features)
 
-### Helpful Items For Contributors
+### Info For Contributors
+* [Current Bugs](https://github.com/MarcelineVQ/endless-sky/wiki/Game-Bugs)
+* [Proposed Enhancements](https://github.com/MarcelineVQ/endless-sky/wiki/Proposed-Enhancements)
+* [Content, Bugs, and Internals] (https://github.com/MarcelineVQ/endless-sky/wiki/Content,-Questions,-and-Interals)
 * [Game Issues] (https://github.com/MarcelineVQ/endless-sky/wiki/Current-Issues-With-The-Game)
 
 ### Fork Specific
