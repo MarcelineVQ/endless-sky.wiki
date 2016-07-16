@@ -1,5 +1,7 @@
 ##bugs
 
+* The Deneb wormhole ends won't be marked as visited for some reason but ultimate thule's will
+
 * being overtop of a non-landable planet will trigger the "you can't land here for x reason" message even if you have a landing target already
 
 * going to the map screen and changing your route while powering up for a jump results in a reset route post-jump and a message saying you can't jump to the selected system, changing your route while powering down from a jump doesn't do this and simply adopts the new path
@@ -114,7 +116,7 @@ is this based on range?
 
 * outfitter should check if you have a slot free to equip a weapon/turret before saying you don't have space for it
 
-* enemy ships should try to capture you when you're disabled, otherwise why have a capture defense stat for the player
+* enemy ships should try to capture you when you're disabled, otherwise the capture defense stat is very limited
 
 * when you request fuel from an escort and it can supply enough for your jump but won't have enough for itself after, it should still provide you with it
 
@@ -221,8 +223,9 @@ alternatively one could use ctrl+click to select multiple outfits and show outfi
 
 * ship turning can be quite jittery when performing a boarding dock, possibly occurs with faster turn speeds, look for solutions to this
 
-* Fighters you capture seem to need to land on a planet before they'll recharge/repair in your bays, I guess 'ownership' doesn't happen until you land, like swizzle color change, is this intended? is this reproduceable?  
-Check if bay regen is based off parent's shield and hull regen 
+* Fighters you capture seem to need to land on a planet before they'll recharge/repair in your bays, I guess 'ownership' doesn't happen until you land, like swizzle color change, is this intended?
+Check if bay regen is based off parent's shield and hull regen  
+is this reproduceable?
 
 ##content
 
@@ -234,10 +237,11 @@ Check if bay regen is based off parent's shield and hull regen
 * barb proton variant should have a slightly different name than barb to make it apparent it's different and not an error in data  
 according to ships.txt barb has a variant name but the shop isn't using it
 
-* Algenib's syndicate fleet presence is too high considering it's two jumps into pirate territory after an empty system and its merchant presence is also strange, bringing goods to the planet makes sense to a degree but everyone nearby will attack merchants
+* Algenib's syndicate fleet presence is too high considering it's two jumps into pirate territory after an empty system and its merchant presence is also strange, bringing goods to the planet makes sense to a degree but everyone nearby will attack merchants  
+this is intended it seems due to events in the freeworld's storyline
 
 * add a ship defibrillator outfit that will bring your ship back online after being disabled for a duration and possibly also give a small amount of hull repair in general  
-redundant, though still good for variety, if escorts become able to repair player atuomatically
+redundant, though still good for variety, if escorts become able to repair player automatically
 
 * the number of nanobots in a system should increase over time if they are able to do hull damage to shipss
 
