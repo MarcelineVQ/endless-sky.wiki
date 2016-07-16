@@ -15,7 +15,7 @@ You can shift+click to carefully plan your route on the map screen
 
 * While on the Ports/Missions screen in the Map Panel you can press 'f' to search for a particular system.
 * While on the Ports screen in the Map Panel, if you have a system selected you can click on the stellar bodies on the system's minimap. If you've visited that location the location's description will be shown.
-* While on the Ports screen in the Map Panel, you can click on Governments, (has/hasnot been visited), and trade goods, to display different informations related to those things in the galaxy.
+* While on the Ports screen in the Map Panel: In the top left you can click on basically every single line of information to display additional informations or filters related to those things in the galaxy.
 * While on the Missions screen in the Map Panel, you can press 'a' to accept a mission, shift+a to cancel a mission, and hold shift+a to cancel multiple missions.
 * While on the Outfitter/Shipyard screen in the Map Panel you can press 'f' to search for a particular outfit/ship.
 * While on the Outfitter/Shipyard screen in the Map Panel you can shift+click on another outfit/ship while you have one selected to see a comparison.
