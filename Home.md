@@ -11,7 +11,7 @@ Welcome to the Endless Sky wiki! Whether you're just looking for more informatio
 * [Current Bugs](https://github.com/MarcelineVQ/endless-sky/wiki/Current-Bugs)
 * [Proposed Enhancements](https://github.com/MarcelineVQ/endless-sky/wiki/Proposed-Enhancements)
 * [Suggested Changes to Mechanics](https://github.com/MarcelineVQ/endless-sky/wiki/Suggested-Changes-to-Mechanics)
-* [Content, Bugs, and Internals](https://github.com/MarcelineVQ/endless-sky/wiki/Content,-Questions,-and-Interals)
+* [Content, Questions, and Internals](https://github.com/MarcelineVQ/endless-sky/wiki/Content,-Questions,-and-Interals)
 
 ### Fork Specific
 * [New Game Modes] (https://github.com/MarcelineVQ/endless-sky/wiki/Permadeath-and-Hardcore)
