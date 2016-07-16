@@ -1,5 +1,8 @@
 ##mechanics
 
+* The route to Aya'k'k from Alnilam goes through Arneb but it would make more sense to go through Hatysa, is Hatysa somehow counting as more dangerous than Arneb despite not having a pirate planet?  
+Does this change if you're friendly with pirates?
+
 * The text for planet names in the map minimap can overlap the frame if large enough, specifically noticeable with Scheat, Charybdis Station
 
 * no one seems to care if you're flying an unliscenced ship despite outfits referencing that as an issue
