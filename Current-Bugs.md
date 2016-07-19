@@ -1,3 +1,5 @@
+* if your ship is landed on a planet but also disabled you can't leave
+
 * drak archon animation may not be playing, check it
 
 * The Deneb wormhole ends won't be marked as visited for some reason but ultimate thule's will
