@@ -1,3 +1,5 @@
+* drak archon animation may not be playing, check it
+
 * The Deneb wormhole ends won't be marked as visited for some reason but ultimate thule's will
 
 * being overtop of a non-landable planet will trigger the "you can't land here for x reason" message even if you have a landing target already
