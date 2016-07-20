@@ -21,6 +21,8 @@ redundant, though still good for variety, if escorts become able to repair playe
 
 ##question
 
+* the choice of when the fleet thumbnails in the bottom left of the main panel are lumped together is very arcane, look into what choices are made when
+
 * main menu map and missions map use slightly different colors or some sort of feathering which affects route line width and colors, intended?
 
 * since it has demarcations, check to see if some unreasonable fuel total breaks the fuel indicator in the main ui
