@@ -15,7 +15,8 @@ Welcome to the Endless Sky wiki! Whether you're just looking for more informatio
 
 ### Fork Specific
 * [New Game Modes] (https://github.com/MarcelineVQ/endless-sky/wiki/Permadeath-and-Hardcore)
-* [Sanitize Branch] (https://github.com/MarcelineVQ/endless-sky/tree/sanitize) Reporting for common sneaky code issues. Requires clang, `scons mode=sanitize`
+* [Sanitize Branch] (https://github.com/MarcelineVQ/endless-sky/tree/sanitize) Reporting for common sneaky code issues. Requires clang,  
+`scons mode=sanitize`
 
 ### Playing Endless Sky
 
