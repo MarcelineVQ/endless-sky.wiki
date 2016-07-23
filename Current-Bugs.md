@@ -29,8 +29,6 @@ technically you could run a play where when you're near to the system center you
 
 * sometimes the travel route is blank despite actually having a route set, possibly happens from messing with the m button often during travel?
 
-* recently I stole a navy carrier and left the system to make the navy friendly again, when I came back right away its drones docked with it before I left the system though I didn't own them
-
 * ships whose only thrusters are reverse can't move in normal cases, basically all it can do is turn and stop for jumps while in the same system as the player, why can the drak do this?  
 ingeniously the drak have a turret that seems to push them backwards each shot as long as it's trained on an enemy
 
@@ -38,7 +36,9 @@ ingeniously the drak have a turret that seems to push them backwards each shot a
 this could be added to TakeOff to refuel ships which are landed on other planets where able
 
 * there are oddities related to unparking ships that aren't in the same system as you, specifically fighters  
-they seem to all choose one ship as parent when then fail to get loaded on other ships so they take off and sit in the system instead, when reentering the system to pick them up they all try to load en masse on one ship at a time, suggesting the parent issue
+they seem to all choose one ship as parent when then fail to get loaded on other ships so they take off and sit in the system instead
+
+* when reentering the a system with fighters in it to pick up they all try to load en masse on one ship at a time
 
 * mission escorts can refuel at planets you can't, there's no real reason for unfettered to be okay with a navy escort refueling if they don't like you
 
