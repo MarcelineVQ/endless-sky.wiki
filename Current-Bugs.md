@@ -6,7 +6,7 @@
 
 * drak archon animation may not be playing, check it
 
-* The Deneb wormhole ends won't be marked as visited for some reason but ultimate thule's will
+* The Deneb wormhole ends won't be marked as visited for some reason but ultimate thule's will, this was partly fixed recently in that the coloring of a system won't be changed by wormhole presence but the visited/not visited tag under the wormhole 'planet' still doesn't register without a `planet` entry
 
 * being overtop of a non-landable planet will trigger the "you can't land here for x reason" message even if you have a landing target already
 
