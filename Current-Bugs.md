@@ -1,3 +1,5 @@
+* ships continue to message you after you die
+
 * I left my fleet on gather and drifted in a system for 4 hours, when I returned the framerate was dying, jumping to a new system was better but didn't fix it completely
 
 * if your ship is landed on a planet but also disabled you can't leave
