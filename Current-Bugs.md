@@ -40,7 +40,7 @@ they seem to all choose one ship as parent and they won't fit when it's fill so 
 other carrier ships will leave to join you but one will stay behind to try to load fighters, but it can't do that when you're not in the system  
 the following two issues are related
 
-* when reentering the a system with fighters in it to pick up they all try to load en masse on one ship at a time
+* when reentering the a system with fighters in it to pick up they all try to load en masse on one ship at a time, this is weird because the 'd' toggle seems to let them pick separate targets easily, maybe parents had been determined to cause that
 
 * if you leave an escort waiting for fighters to dock it will stay in the system waiting for them to dock forever since they don't seem to be able to when you're not present
 
