@@ -1,5 +1,7 @@
 ##content
 
+* weapons that fire weapons, like a rocket that shoots down missiles or an orb that shoots lasers at anything in range
+
 * neutron weaponry that kills the crew of a ship, seriously overpowered and I can't imagine how you'd balance it but it's a well known sci-fi thing
 
 * Korath Raiders use Intrusion Countermeasure outfit which has quarg icon and flavor text
