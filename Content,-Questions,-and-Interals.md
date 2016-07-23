@@ -21,6 +21,8 @@ redundant, though still good for variety, if escorts become able to repair playe
 
 ##question
 
+* Does killing people when boarding cause rep changes?
+
 * the choice of when the fleet thumbnails in the bottom left of the main panel are lumped together is very arcane, look into what choices are made when
 
 * main menu map and missions map use slightly different colors or some sort of feathering which affects route line width and colors, intended?
