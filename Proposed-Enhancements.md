@@ -74,7 +74,7 @@ alternatively one could use ctrl+click to select multiple outfits and show outfi
 `lance 3` weapon will strike though up to 3 targets
 
 * weapons whose projectiles go right to the target or only hit things near the target  
-it seems like the gridfire turret was intended to hit its target directly based on how it looks visually but it will still hit intervening targets, this would allow it to hit directly
+it seems like the gridfire turret was intended to hit its target directly based on how it looks visually but it will still hit intervening targets, this would allow it to hit directly  
 `warp [pixel radius]` radius determines how far away from the target to consider checking for hits, omitting it means the weapon will hit only the target's location
 
 * damage-over-time weapon attribute  
