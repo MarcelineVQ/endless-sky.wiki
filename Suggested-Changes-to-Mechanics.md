@@ -1,5 +1,7 @@
 ##mechanics
 
+* map outfit panel doesn't show fractional outfit mass
+
 * escorts can plot routes that run them out of fuel instead of refueling on the way in easy places
 
 * The route to Aya'k'k from Alnilam goes through Arneb but it would make more sense to go through Hatysa, is Hatysa somehow counting as more dangerous than Arneb despite not having a pirate planet?  
