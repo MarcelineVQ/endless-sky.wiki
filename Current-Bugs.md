@@ -36,15 +36,17 @@ ingeniously the drak have a turret that seems to push them backwards each shot a
 this could be added to TakeOff to refuel ships which are landed on other planets where able
 
 * there are oddities related to unparking ships that aren't in the same system as you, specifically fighters  
-they seem to all choose one ship as parent when then fail to get loaded on other ships so they take off and sit in the system instead
+they seem to all choose one ship as parent and they won't fit when it's fill so they take off and sit in the system instead  
+other carrier ships will leave to join you but one will stay behind to try to load fighters, but it can't do that when you're not in the system  
+the following two issues are related
 
 * when reentering the a system with fighters in it to pick up they all try to load en masse on one ship at a time
+
+* if you leave an escort waiting for fighters to dock it will stay in the system waiting for them to dock forever since they don't seem to be able to when you're not present
 
 * mission escorts can refuel at planets you can't, there's no real reason for unfettered to be okay with a navy escort refueling if they don't like you
 
 * there seems to be cases where an empty target causes ships to fly off into the wild blue yonder
-
-* it seems like if you leave an escort waiting for fighters to dock it will stay in the system waiting for them to dock forever since they don't seem to be able to when you're not present
 
 * pressing certain buttons while in the map panel passes them through to the main panel, e.g. you can turn off autopilot by pressing any of the AutopilotCancelKeys while on the map. Since AutopilotCancelKeys are only available in AI.cpp it means that map key presses are bleeding through to AI::UpdateKeys
 
