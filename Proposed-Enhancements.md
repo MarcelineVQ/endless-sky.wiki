@@ -1,6 +1,6 @@
 ##enhancements
 
-* reputations tab for info panel
+* reputations tab for info panel possibly also including tribute specifics there
 
 * flagship should be parkable but it moves the next non-selected ship to the top of the list?
 
