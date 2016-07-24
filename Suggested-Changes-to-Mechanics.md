@@ -1,5 +1,7 @@
 ##mechanics
 
+* turrets that require crew should be able to track independently if a ship hasn't been ordered 'f' to attack a specific target
+
 * rep losses should depend on the cost of a ship as well as crew, this lets you gain rep with enemies of automatons
 
 * map outfit panel should show fractional outfit mass
