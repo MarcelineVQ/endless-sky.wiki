@@ -1,6 +1,6 @@
 ##enhancements
 
-* reputations tab for info panel possibly also including tribute specifics there
+* reputations tab for info panel possibly also including tribute specifics there, allowing you to tick-off a rep you want to track on the main panel
 
 * flagship should be parkable but it moves the next non-selected ship to the top of the list?
 
