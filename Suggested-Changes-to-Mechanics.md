@@ -1,6 +1,8 @@
 ##mechanics
 
-* map outfit panel doesn't show fractional outfit mass
+* rep losses should depend on the cost of a ship as well as crew, this lets you gain rep with enemies of automatons
+
+* map outfit panel should show fractional outfit mass
 
 * escorts can plot routes that run them out of fuel instead of refueling on the way in easy places
 
