@@ -2,7 +2,7 @@
 
 * ships with only enough power to turn or to thrust should alternate which they do per tick while under player control, the movement AI (such as docking or landing) seems cable of doing this
 
-* turrets that require crew should be able to track independently if a ship hasn't been ordered 'f' to attack a specific target
+* turrets that require crew should be able to track independently of the ship's main target with a priority to attack things that have been marked by 'f'
 
 * rep losses should depend on the cost of a ship as well as crew, this lets you gain rep with enemies of automatons
 
