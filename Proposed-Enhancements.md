@@ -18,6 +18,8 @@ outfit "Illegal Thing"
 
 * clicking a target on the radar could select it
 
+* right clicking a spot on the radar could send your ships to hold that spot
+
 * some way to see base stats of a ship in game, you should be able to know that your stolen mereti/sestor ship has inherant ramscooping
 
 * planetary storage facilities for outfits you might want to keep in reserve
