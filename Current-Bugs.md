@@ -1,5 +1,7 @@
 * dieing from a conversation doesn't pop panels properly
 
+* provoked merchant clipper kept trying to attack me, stayed in typical laser range and position but wasn't firing anything, should't have beena power issue as I wasn't attacking its shields, another personality bug?
+
 * escort mission enemy disabled my ship and then stopped acting, allowed itself to be attacked by others without reacting. if I was repaired it would become active again. repeatable with very first escort missions available to a new pilot  
 possibly related to personalities
 
