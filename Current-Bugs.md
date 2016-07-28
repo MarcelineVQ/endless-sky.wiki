@@ -1,4 +1,4 @@
-* escort mission enemy disabled my ship and then stopped acting, allowed itself to be attacked by others without reacting. if I was repaired it would become active again  
+* escort mission enemy disabled my ship and then stopped acting, allowed itself to be attacked by others without reacting. if I was repaired it would become active again. repeatable with very first escort missions available ot new pilot  
 possibly related to personalities
 
 * Missions escorts will sometimes fire on disabled enemy ships
