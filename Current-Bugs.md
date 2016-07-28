@@ -1,4 +1,5 @@
-* escort mission enemy disabled my ship and then stopped acting, allowed itself to be killed by others, possibly related to personalities?
+* escort mission enemy disabled my ship and then stopped acting, allowed itself to be attacked by others without reacting. if I was repaired it would become active again  
+possibly related to personalities
 
 * Missions escorts will sometimes fire on disabled enemy ships
 
