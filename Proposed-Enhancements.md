@@ -1,5 +1,7 @@
 ##enhancements
 
+* conversation `die` option should take an optional parameter for a message to show on death, forced death is a shocker so the content creator might want the option to clarify something via death message
+
 * shift-h should hold fire for fleet, anti-missile still fires
 
 * reputations tab for info panel possibly also including tribute specifics there, allowing you to tick-off a rep you want to track on the main panel
