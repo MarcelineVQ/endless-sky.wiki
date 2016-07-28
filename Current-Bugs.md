@@ -1,3 +1,5 @@
+* escort mission enemy disabled my ship and then stopped acting, allowed itself to be killed by others, possibly related to personalities?
+
 * Missions escorts will sometimes fire on disabled enemy ships
 
 * ships continue to message you after you die
