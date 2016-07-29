@@ -1,3 +1,5 @@
+* Stealing an integral part from a ship, capturing it, then landing at an outfitter in the same system will cause you to be unable to leave the outfitter without closing the game
+
 * dieing from a conversation doesn't pop panels properly
 
 * provoked merchant clipper kept trying to attack me, stayed in typical laser range and position but wasn't firing anything, should't have beena power issue as I wasn't attacking its shields, another personality bug?
