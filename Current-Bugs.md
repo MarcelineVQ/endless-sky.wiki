@@ -1,3 +1,5 @@
+* sometimes when you go to hyperspace you don't arrive in the same spot as your escorts when you leave at the same time, difficult to reproduce as reloading the game fixes it
+
 * Stealing an integral part from a ship, capturing it, then landing at an outfitter in the same system will cause you to be unable to leave the outfitter without closing the game
 
 * dieing from a conversation doesn't pop panels properly
