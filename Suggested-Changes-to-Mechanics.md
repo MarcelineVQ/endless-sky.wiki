@@ -1,5 +1,7 @@
 ##mechanics
 
+* there's a lead-time issue when mixing beam and projectile weaponry
+
 * ships with only enough power to turn or to thrust should alternate which they do per tick while under player control, the movement AI (such as docking or landing) seems cable of doing this
 
 * turrets that require crew should be able to track independently of the ship's main target with a priority to attack things that have been marked by 'f'
