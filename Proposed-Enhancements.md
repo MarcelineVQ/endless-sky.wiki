@@ -1,5 +1,7 @@
 ##enhancements
 
+* Capture experience for crew, wherein crew for flagship is tracked and their stats improve each time they survive an attack or defend action up to some reasonable limit like 1.5 or 2x base stat
+
 * conversation `die` option should take an optional parameter for a message to show on death, forced death is a shocker so the content creator might want the option to clarify something via death message
 
 * shift-h should hold fire for fleet, anti-missile still fires
