@@ -1,4 +1,5 @@
-* sometimes when you go to hyperspace you don't arrive in the same spot as your escorts when you leave at the same time, difficult to reproduce as reloading the game fixes it
+* sometimes when you go to hyperspace you don't arrive in the same spot as your escorts when you leave at the same time, difficult to reproduce as reloading the game fixes it  
+additionally sometimes the fleet tends to gather on a spot that isn't the flagship when idle, though moving tends to fix that. are both these problems related to when the 'fleet center' is calculated?
 
 * Stealing an integral part from a ship, capturing it, then landing at an outfitter in the same system will cause you to be unable to leave the outfitter without closing the game
 
