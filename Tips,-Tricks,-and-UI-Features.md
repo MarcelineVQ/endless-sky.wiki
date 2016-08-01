@@ -1,5 +1,7 @@
 # Less Known UI Features
 
+* The small arrow that can appear on the outside of the minimap points in the direction of the next system in your travel route
+
 * You can rearrange turret and weapon placement on your ships in the Ship Info panel (i)
 
 * Clicking on the landscape picture while on a planet will take you back to the planet description.
