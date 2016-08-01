@@ -1,5 +1,7 @@
 ##mechanics
 
+* hitting f on a target you already hit f on should tell your escorts to expend ammo to take it out
+
 * Crew Salaries row in bank should list owed salaries, possibly just by accruing onto the existing payment amount
 
 * there's a lead-time issue when mixing beam and projectile weaponry
