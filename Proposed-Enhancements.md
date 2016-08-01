@@ -39,7 +39,7 @@ the author wasn't thrilled by this idea because these missions are supposed to b
 
 * create a travel route by dragging the mouse
 
-* Create a message log pane that pops up when you click on the message area, stores every message in the current game session.
+* Create a message log pane that pops up when you click on the message area, stores every message in the current game session. Also allow scrolling the mouse wheel on the message section to refresh old messages you may have missed  
 
 * F1 menus that explain what can be done with any given top UI element
 
