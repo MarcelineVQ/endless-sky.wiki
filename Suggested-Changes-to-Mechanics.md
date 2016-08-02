@@ -1,5 +1,7 @@
 ##mechanics
 
+* handtohand outfits should probably cost mass when they number greater than your crew count
+
 * hitting f on a target you already hit f on should tell your escorts to expend ammo to take it out
 
 * Crew Salaries row in bank should list owed salaries, possibly just by accruing onto the existing payment amount
