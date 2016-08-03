@@ -1,3 +1,5 @@
+* docking with a ship that flies off while you're in the 'slide' part of docking will cause you to move very rapidly
+
 * sometimes when you go to hyperspace you don't arrive in the same spot as your escorts when you leave at the same time, difficult to reproduce as reloading the game fixes it  
 additionally sometimes the fleet tends to gather on a spot that isn't the flagship when idle, though moving tends to fix that. are both these problems related to when the 'fleet center' is calculated?
 
