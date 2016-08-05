@@ -10,7 +10,7 @@
 You can shift+click to carefully plan your route on the map screen
 
 * You can select multiple ships in the Outfitter, Shipyard, and Info panel using shift+click or ctrl+click, this also means you can sell multiple ships at once.
-* The Info Panel 'i' can be used to park 'p' ships when landed on a planet.
+* The Info Panel 'i' can be used to park ships when landed on a planet.
 * You can reorganize ships while in the Info Panel while landed.
 * The Info Panel hasa a dump cargo button which can dump cargo when in flight by selecting specific cargo or dump all cargo by selecting none
 * Clicking on a ship's name in the Ship Info tab of the Info Panel allows you to rename the ship.
