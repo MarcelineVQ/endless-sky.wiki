@@ -1,5 +1,7 @@
 ##mechanics
 
+* non-arrow-key buttons that interrupt autopilot should only do so it they're success full in their action, land should only interrupt board if there's a planet to go to, b should only interrupt land if there's something to board, etc
+
 * a ship that beats you in melee should repair their own ship so it can do things
 
 * Map will say "You have not yet mapped a route to this system." if you select a place you can't path to but have visited.
