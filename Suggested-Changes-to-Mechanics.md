@@ -1,5 +1,7 @@
 ##mechanics
 
+* a ship that beats you in melee should repair their own ship so it can do things
+
 * Map will say "You have not yet mapped a route to this system." if you select a place you can't path to but have visited.
 
 * handtohand outfits should probably cost mass when they number greater than your crew count
