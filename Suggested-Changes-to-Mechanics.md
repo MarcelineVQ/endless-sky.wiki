@@ -10,7 +10,7 @@
 
 * hitting f on a target you already hit f on should tell your escorts to expend ammo to take it out
 
-* Crew Salaries row in bank should list owed salaries, currently owed salaries seems to extend onto your top mortgage
+* Crew Salaries row in bank should list owed salaries
 
 * there's a lead-time issue when mixing beam and projectile weaponry
 
