@@ -1,5 +1,7 @@
 ##mechanics
 
+* If you need 200 fuel to jump and you have 100, asking for help from someone who can only spare 100 should give it to you, currently they have to be able to spare 200 since that's the cost of a 'jump' for you I believe
+
 * non-arrow-key buttons that interrupt autopilot should only do so it they're success full in their action, land should only interrupt board if there's a planet to go to, b should only interrupt land if there's something to board, etc
 
 * a ship that beats you in melee should repair their own ship so it can do things
