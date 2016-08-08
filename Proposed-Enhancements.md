@@ -1,6 +1,6 @@
 ##enhancements
 
-* Ability to fire an escort has been requested but it would make more sense to fix the issues you'd need that for, for example people want to fire an escort because it's drifted foreverfar away in a system and doesn't have the fuel to jump out, instead just have the fix be that ships too far out in a system are moved close to the center again after some time
+* Ability to fire an escort has been requested but it would make more sense to fix the issues you'd need that for, for example people want to fire an escort because it's drifted foreverfar away in a system and doesn't have the fuel to jump out, instead just have the fix be that ships too far out in a system are moved close to the center again after some time when you're not there
 
 * swivel attribute for guns  
 So for example a fixed mount weapon can only fire forward, but the weapon in that slot might have an attribute like `swivel 15` which means that it can track up to 15 degrees away from its facing.
