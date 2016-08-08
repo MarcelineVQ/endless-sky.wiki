@@ -1,5 +1,10 @@
 ##enhancements
 
+* swivel attribute for guns  
+So for example a fixed mount weapon can only fire forward, but the weapon in that slot might have an attribute like `swivel 15` which means that it can track up to 15 degrees away from its facing.
+
+* ^ turrets with a facing attribute and an arc attribute, limiting their firing arcs
+
 * Capture experience for crew, wherein crew for flagship is tracked and their stats improve each time they survive an attack or defend action up to some reasonable limit like 1.5 or 2x base stat
 
 * conversation `die` option should take an optional parameter for a message to show on death, forced death is a shocker so the content creator might want the option to clarify something via death message
