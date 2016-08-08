@@ -1,6 +1,6 @@
 ##mechanics
 
-* AI.cpp:419 only checks for fighter but it should probably also check for drone
+* AI.cpp:419 hasSpace only checks for fighter but it should probably also check for drone
 
 * take-off AI isn't assigning enough parents for fighters in systems you aren't present in so one ship will load fighters and the rest will come to you stranding the remaining fighters
 
