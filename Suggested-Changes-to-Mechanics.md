@@ -1,7 +1,5 @@
 ##mechanics
 
-* AI.cpp:419 hasSpace only checks for fighter but it should probably also check for drone
-
 * take-off AI isn't assigning enough parents for fighters in systems you aren't present in so one ship will load fighters and the rest will come to you stranding the remaining fighters
 
 * If you need 200 fuel to jump and you have 100, asking for help from someone who can only spare 100 should give it to you, currently they have to be able to spare 200 since that's the cost of a 'jump' for you I believe
