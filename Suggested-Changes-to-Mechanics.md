@@ -8,7 +8,7 @@
 
 * Map will say "You have not yet mapped a route to this system." if you select a place you can't path to but have visited.
 
-* handtohand outfits should probably cost mass when they number greater than your crew count
+* handtohand outfits should probably cost mass when they number greater than your crew count, currently they can be used as currency when dodging the bank mechanics
 
 * hitting f on a target you already hit f on should tell your escorts to expend ammo to take it out
 
