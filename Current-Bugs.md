@@ -16,7 +16,7 @@ possibly related to personalities
 
 * Missions escorts will sometimes fire on disabled enemy ships
 
-* ships continue to message you after you die
+* ships continue to message you after you die, fixed in little-fixes
 
 * I left my fleet on gather and drifted in a system for 4 hours, when I returned the framerate was dying, jumping to a new system was better but didn't fix it completely
 
@@ -28,7 +28,7 @@ possibly related to personalities
 the `planet` entry is omitted so that a wormhole link won't be drawn to the distance pug system  
 this was partly fixed recently in that the coloring of a system's visited-completion won't be changed by wormhole presence but the visited/not visited tag under the wormhole 'planet' still doesn't register without a `planet` entry
 
-* being overtop of a non-landable planet will trigger the "you can't land here for x reason" message even if you have a landing target already
+* being overtop of a non-landable planet will trigger the "you can't land here for x reason" message even if you have a landing target already. This is probably not actually an issue since it's nearly pointless to have this message at all if it doesn't show up all the time since you can't clear a planetary target
 
 * going to the map screen and changing your route while powering up for a jump results in a reset route post-jump and a message saying you can't jump to the selected system, changing your route while powering down from a jump doesn't do this and simply adopts the new path
 
