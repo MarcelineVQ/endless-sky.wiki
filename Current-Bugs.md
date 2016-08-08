@@ -1,5 +1,3 @@
-* ammo doesn't seem to be included in your net worth
-
 * docking with a ship that flies off while you're in the 'slide' part of docking will cause you to move very rapidly
 
 * sometimes when you go to hyperspace you don't arrive in the same spot as your escorts when you leave at the same time, difficult to reproduce as reloading the game fixes it  
