@@ -1,3 +1,5 @@
+* sound level bar seems to have moved with the recent ui rect changes
+
 * docking with a ship that flies off while you're in the 'slide' part of docking will cause you to move very rapidly
 
 * sometimes when you go to hyperspace you don't arrive in the same spot as your escorts when you leave at the same time, difficult to reproduce as reloading the game fixes it  
@@ -20,7 +22,7 @@ possibly related to personalities
 
 * if your ship is landed on a planet but also disabled you can't leave
 
-* drak archon animation may not be playing, check it
+* drak archon animation may not be playing, check it -- it plays, it's just very subtle
 
 * The Deneb wormhole ends won't be marked as visited due to a missing `planet` entry but ultimate thule's will.  
 the `planet` entry is omitted so that a wormhole link won't be drawn to the distance pug system  
