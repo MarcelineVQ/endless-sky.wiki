@@ -25,7 +25,7 @@ The problem seems to be that they all pile onto one ship at a time so the rest o
 
 * rep losses should depend on the cost of a ship as well as crew, this lets you gain rep with enemies of automatons
 
-* map outfit panel should show fractional outfit mass
+* map outfit panel should show fractional outfit space, they do it's just that ammo doesn't take up outfit space just mass
 
 * escorts can plot routes that run them out of fuel instead of refueling on the way in easy places
 
