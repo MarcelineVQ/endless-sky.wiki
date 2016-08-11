@@ -35,6 +35,8 @@ You can shift+click to carefully plan your route on the map screen
 
 # Tips 'N Tricks
 
+* fighters/drones in a bay use excess shield and hull regeneration from their parent to regenerate, if your docked fighter isn't healing it's because the parent is hurt
+
 * Missile tracking types do matter, infrared tracks better if your ship is currently hot, Optical tracks based on a target's mass, and Radar is mitigated by radar jamming outfits.
 
 * boarding an enemy vessel with your flagship will steal the enemie's fuel
