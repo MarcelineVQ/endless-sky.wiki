@@ -1,4 +1,4 @@
-* sound level bar seems to have moved with the recent ui rect changes
+* Choosing sparrow then capturing something without earning combat rep for it will push your cargo space into the next bracket and you'll stop getting small escort missions because your cargo is too high and your combat rating too low
 
 * docking with a ship that flies off while you're in the 'slide' part of docking will cause you to move very rapidly
 
