@@ -2,7 +2,7 @@
 
 * docking with a ship that flies off while you're in the 'slide' part of docking will cause you to move very rapidly
 
-* sometimes when you go to hyperspace you don't arrive in the same spot as your escorts when you leave at the same time, difficult to reproduce as reloading the game fixes it  
+* sometimes when you go to hyperspace you don't arrive in the same spot as your escorts when you leave at the same time, difficult to reproduce as reloading the game fixes iut  
 additionally sometimes the fleet tends to gather on a spot that isn't the flagship when idle, though moving tends to fix that. are both these problems related to when the 'fleet center' is calculated?
 
 * Stealing an integral part from a ship, capturing it, then landing at an outfitter in the same system will cause you to be unable to leave the outfitter without closing the game
@@ -47,7 +47,8 @@ technically you could run a play where when you're near to the system center you
 
 * ships sometimes jitter in place and blur, turning might need a fudge factor or blurring might need one or there's possibly a rounding issue when deciding which direction to face since this happens most when the ships don't have targets and are mimicking the player's actions
 
-* quarg wardragon ran out of fuel in Feroteri, left when I refueled it, not sure if its friends left without or or why it was still there
+* quarg wardragon ran out of fuel in Feroteri, left when I refueled it, not sure if its friends left without or or why it was still there  
+saw lone quarg run out of fuel in human space, fuel isn't being rationed properly for jump drives?
 
 * sometimes the travel route is blank despite actually having a route set, possibly happens from messing with the m button often during travel?
 
