@@ -1,3 +1,6 @@
+* alt + clicking hire button on hire crew panel doesn't work, but shit and ctrl combinations do  
+alt + h works fine
+
 * Choosing sparrow then capturing something without earning combat rep for it will push your cargo space into the next bracket and you'll stop getting small escort missions because your cargo is too high and your combat rating too low
 
 * docking with a ship that flies off while you're in the 'slide' part of docking will cause you to move very rapidly
