@@ -1,3 +1,5 @@
+* holding the jump key while out of fuel will spam an alert noise instead of playing it once
+
 * a world ship firing banishers at me had them blocked by multiple asteroids but it still pushed my ship
 
 * alt + clicking hire button on hire crew panel doesn't work, but shit and ctrl combinations do  
